@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div id="prog"></div>
 <header class="head">
   <a class="logo" href="#top">alexandr.pw</a>
   <nav class="nav">
@@ -20,47 +21,67 @@
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="blob"></div>
-    <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+  <section class="hero" id="hero">
+    <div class="float glass term" data-s="-.12"><i></i><i></i><i></i><pre><b>$</b> wp site --since=2015
+<u>✓</u> <span id="tW">20</span> projects shipped
+<u>✓</u> design · code · seo · ads
+<b>$</b> <span class="caret"></span></pre></div>
+    <div class="float glass chip c1" data-s="-.28">WordPress</div>
+    <div class="float glass chip c2" data-s="-.2">Figma → HTML</div>
+    <div class="float glass shot s1" data-s="-.35" id="sh1"></div>
+    <div class="float glass shot s2" data-s="-.5" id="sh2"></div>
+    <p class="tag" data-i18n="hero.eyebrow"></p>
     <h1 data-i18n="hero.title"></h1>
     <p class="lead" data-i18n="hero.lead"></p>
-    <a class="btn" href="#contact" data-i18n="hero.cta"></a>
-    <div class="stats">
-      <div><b id="sYears">0</b><span data-i18n="stats.years"></span></div>
-      <div><b id="sWorks">0</b><span data-i18n="stats.works"></span></div>
-      <div><b id="sPosts">0</b><span data-i18n="stats.posts"></span></div>
+    <div class="btns">
+      <a class="btn" href="#contact" data-i18n="hero.cta"></a>
+      <a class="btn ghost" href="#work" data-i18n="nav.work"></a>
     </div>
+    <div class="scroll">scroll</div>
   </section>
+
+  <div class="stats">
+    <div class="stat glass rv"><b id="sYears">0</b><span data-i18n="stats.years"></span></div>
+    <div class="stat glass rv"><b id="sWorks">0</b><span data-i18n="stats.works"></span></div>
+    <div class="stat glass rv"><b id="sPosts">0</b><span data-i18n="stats.posts"></span></div>
+  </div>
 
   <div class="marquee" aria-hidden="true"><div id="marq"></div></div>
 
   <section id="work">
-    <h2 class="rv"><span data-i18n="nav.work"></span><sup id="cW"></sup></h2>
+    <div class="sh rv"><div><small>// 01</small><h2 data-i18n="nav.work"></h2></div><span class="cnt" id="cW"></span></div>
     <div class="grid" id="works"></div>
   </section>
 
   <section id="articles">
-    <h2 class="rv"><span data-i18n="nav.articles"></span><sup id="cP"></sup></h2>
+    <div class="sh rv"><div><small>// 02</small><h2 data-i18n="nav.articles"></h2></div><span class="cnt" id="cP"></span></div>
     <ul class="list" id="posts"></ul>
   </section>
 
   <section id="clients">
-    <h2 class="rv" data-i18n="nav.clients"></h2>
-    <ul class="clients" id="clientList"></ul>
+    <div class="sh rv"><div><small>// 03</small><h2 data-i18n="nav.clients"></h2></div></div>
+    <div class="marquee cl"><div id="cl1"></div></div>
+    <div class="marquee cl rev"><div id="cl2"></div></div>
   </section>
 
   <section id="contact">
-    <h2 class="rv" data-i18n="nav.contact"></h2>
-    <p class="lead" data-i18n="contact.text"></p>
-    <p><a class="big" href="mailto:ask@alexandr.pw">ask@alexandr.pw</a></p>
-    <p class="muted"><span data-i18n="contact.phone"></span>: <a href="tel:+79811654023">+7 981 165-40-23</a></p>
-    <p class="muted"><a href="https://t.me/AlexandrPW" rel="noopener">Telegram</a> · <a href="https://vk.com/alexandr_pw" rel="noopener">VK</a> · <a href="https://www.instagram.com/alex_apw/" rel="noopener">Instagram</a> · <a href="https://github.com/UralDeveloper" rel="noopener">GitHub</a></p>
+    <div class="cta rv">
+      <small class="mono" style="opacity:.6">// 04</small>
+      <h2 data-i18n="nav.contact"></h2>
+      <p class="lead" data-i18n="contact.text"></p>
+      <a class="big" href="mailto:ask@alexandr.pw">ask@alexandr.pw</a>
+      <div class="links">
+        <a href="tel:+79811654023">+7 981 165-40-23</a>
+        <a href="https://t.me/AlexandrPW" rel="noopener">Telegram</a>
+        <a href="https://vk.com/alexandr_pw" rel="noopener">VK</a>
+        <a href="https://www.instagram.com/alex_apw/" rel="noopener">Instagram</a>
+        <a href="https://github.com/UralDeveloper" rel="noopener">GitHub</a>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer class="foot"><span>© <span id="year"></span> alexandr.pw</span></footer>
-<div class="cur" id="cur"></div>
+<footer class="foot"><span>© <span id="year"></span> alexandr.pw</span><span>WordPress · since 2015</span></footer>
 <script src="js/app.js"></script>
 </body>
 </html>
