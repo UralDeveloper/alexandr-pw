@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Alexandr — web developer",
+    "description": "Websites, interfaces and digital products."
+  },
+  "nav": {
+    "work": "Work",
+    "articles": "Articles",
+    "clients": "Clients",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Web development & design",
+    "title": "I build websites that simply work.",
+    "lead": "Websites and digital products for business: from idea and design to launch and support.",
+    "cta": "Discuss a project"
+  },
+  "contact": {
+    "text": "Tell me about your task — I reply within a day."
+  },
+  "works": [
+    {
+      "title": "Project 1",
+      "meta": "Website · WordPress"
+    },
+    {
+      "title": "Project 2",
+      "meta": "Landing · Design"
+    },
+    {
+      "title": "Project 3",
+      "meta": "E-commerce"
+    },
+    {
+      "title": "Project 4",
+      "meta": "Telegram Mini App"
+    },
+    {
+      "title": "Project 5",
+      "meta": "Redesign"
+    },
+    {
+      "title": "Project 6",
+      "meta": "Web app"
+    }
+  ],
+  "posts": [
+    {
+      "date": "2026-12-01",
+      "title": "Headless WordPress on GitHub Pages"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "How to choose a CMS"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "SEO for multilingual sites"
+    }
+  ],
+  "clients": [
+    "Client 1",
+    "Client 2",
+    "Client 3",
+    "Client 4",
+    "Client 5",
+    "Client 6"
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Александр — веб-разработчик</title>
+<meta name="description" content="Сайты, интерфейсы и цифровые продукты.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="head">
+  <a class="logo" href="#top">alexandr.pw</a>
+  <nav class="nav">
+    <a href="#work" data-i18n="nav.work"></a>
+    <a href="#articles" data-i18n="nav.articles"></a>
+    <a href="#clients" data-i18n="nav.clients"></a>
+    <a href="#contact" data-i18n="nav.contact"></a>
+  </nav>
+  <div class="lang" id="lang"></div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+    <h1 data-i18n="hero.title"></h1>
+    <p class="lead" data-i18n="hero.lead"></p>
+    <a class="btn" href="#contact" data-i18n="hero.cta"></a>
+  </section>
+
+  <section id="work">
+    <h2 data-i18n="nav.work"></h2>
+    <div class="grid" id="works"></div>
+  </section>
+
+  <section id="articles">
+    <h2 data-i18n="nav.articles"></h2>
+    <ul class="list" id="posts"></ul>
+  </section>
+
+  <section id="clients">
+    <h2 data-i18n="nav.clients"></h2>
+    <ul class="clients" id="clientList"></ul>
+  </section>
+
+  <section id="contact">
+    <h2 data-i18n="nav.contact"></h2>
+    <p class="lead" data-i18n="contact.text"></p>
+    <p><a class="big" href="mailto:hello@alexandr.pw">hello@alexandr.pw</a></p>
+    <p class="muted"><a href="https://t.me/" rel="noopener">Telegram</a> · <a href="https://github.com/UralDeveloper" rel="noopener">GitHub</a></p>
+  </section>
+</main>
+
+<footer class="foot"><span>© <span id="year"></span> alexandr.pw</span></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
