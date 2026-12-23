@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как разместить несколько слайдеров SwiperJS — alexandr.pw</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-base="../">
+<header class="head">
+  <a class="logo" href="../index.html">alexandr.pw</a>
+  <nav class="nav">
+    <a href="../index.html#work" data-i18n="nav.work"></a>
+    <a href="../index.html#articles" data-i18n="nav.articles"></a>
+    <a href="../index.html#clients" data-i18n="nav.clients"></a>
+    <a href="../index.html#contact" data-i18n="nav.contact"></a>
+  </nav>
+  <div class="lang" id="lang"></div>
+</header>
+<main>
+  <article class="post">
+    <p class="muted"><time>2021-10-21</time> · <span data-i18n="post.ru"></span></p>
+    <h1>Как разместить несколько слайдеров SwiperJS</h1>
+    <div class="body">
+<p class="wp-block-paragraph">На проектах часто бывает такое, что требуется разместить несколько одинаковых слайдеров на одной странице, но инициализировать несколько раз слайдер с одним JS шаблоном не совсем правильно. Так как сделать это правильно?</p>
+
+
+
+<!--more-->
+
+
+
+<p class="wp-block-paragraph">На самом деле это все легко и просто. В этой статье я покажу как сделать это.</p>
+
+
+
+<p class="wp-block-paragraph">Ставим как обычно слайдер, но добавляем атрибут data с удобным названием</p>
+
+
+
+<pre class="wp-block-code"><code lang="markup" class="language-markup">&lt;div data-slider-id="slider-1" class="swiper mySwiper">
+    &lt;div class="swiper-wrapper">
+    &lt;div class="swiper-slide">Slide 1&lt;/div>
+    &lt;div class="swiper-slide">Slide 2&lt;/div>
+    &lt;div class="swiper-slide">Slide 3&lt;/div>
+    &lt;div class="swiper-slide">Slide 4&lt;/div>
+    &lt;div class="swiper-slide">Slide 5&lt;/div>
+    &lt;div class="swiper-slide">Slide 6&lt;/div>
+    &lt;div class="swiper-slide">Slide 7&lt;/div>
+    &lt;div class="swiper-slide">Slide 8&lt;/div>
+    &lt;div class="swiper-slide">Slide 9&lt;/div>
+    &lt;/div>
+    &lt;div class="swiper-button-next">&lt;/div>
+    &lt;div class="swiper-button-prev">&lt;/div>
+&lt;/div></code></pre>
+
+
+
+<p class="wp-block-paragraph">Так же делам инициализацию слайдера, но уже не стандартную как в документации</p>
+
+
+
+<pre class="wp-block-code"><code lang="javascript" class="language-javascript">var swiper_list = $("[data-slider-id]");
+$(swiper_list).each(function() {
+    let swiper_slider_id = $(this).attr('data-slider-id');
+    var swiper = new Swiper(".mySwiper", {
+        spaceBetween: 10,
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+    });
+});</code></pre>
+</div>
+    <p><a class="btn" href="../index.html#articles" data-i18n="post.back"></a></p>
+  </article>
+</main>
+<footer class="foot"><span>© <span id="year"></span> alexandr.pw</span></footer>
+<script src="../js/app.js"></script>
+</body>
+</html>

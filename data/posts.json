@@ -1,0 +1,47 @@
+[
+ {
+  "slug": "wpcf7-initform-is-not-a-function-ili-kak-ispravit-otpravku-form-v-elementor",
+  "date": "2022-06-10",
+  "title": "wpcf7.initForm is not a function или как исправить отправку форм в Elementor"
+ },
+ {
+  "slug": "kak-sdelat-backdoor-v-wordpress",
+  "date": "2021-11-22",
+  "title": "Как сделать backdoor в WordPress"
+ },
+ {
+  "slug": "kak-razmestit-neskolko-slajderov-swiperjs",
+  "date": "2021-10-21",
+  "title": "Как разместить несколько слайдеров SwiperJS"
+ },
+ {
+  "slug": "kak-vyvesti-minimalnuju-cenu-tovarov-v-kategorii",
+  "date": "2021-06-27",
+  "title": "Как вывести минимальную цену товаров в категории"
+ },
+ {
+  "slug": "kak-ispravit-oshibku-wp-json-wp-v2-users-me-_locale-user-403",
+  "date": "2021-06-27",
+  "title": "Как исправить ошибку /wp-json/wp/v2/users/me?_locale=user 403"
+ },
+ {
+  "slug": "vyvesti-nazvanie-menju",
+  "date": "2021-06-21",
+  "title": "Вывести название меню"
+ },
+ {
+  "slug": "acf-pole-oblast-teksta",
+  "date": "2021-05-13",
+  "title": "ACF | поле Область текста"
+ },
+ {
+  "slug": "acf-pole-tekst",
+  "date": "2021-05-12",
+  "title": "ACF | поле Текст"
+ },
+ {
+  "slug": "vvedenie-v-acf",
+  "date": "2021-05-12",
+  "title": "Введение в ACF"
+ }
+]

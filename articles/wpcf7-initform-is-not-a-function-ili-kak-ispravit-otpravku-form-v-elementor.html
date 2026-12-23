@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wpcf7.initForm is not a function или как исправить отправку форм в Elementor — alexandr.pw</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-base="../">
+<header class="head">
+  <a class="logo" href="../index.html">alexandr.pw</a>
+  <nav class="nav">
+    <a href="../index.html#work" data-i18n="nav.work"></a>
+    <a href="../index.html#articles" data-i18n="nav.articles"></a>
+    <a href="../index.html#clients" data-i18n="nav.clients"></a>
+    <a href="../index.html#contact" data-i18n="nav.contact"></a>
+  </nav>
+  <div class="lang" id="lang"></div>
+</header>
+<main>
+  <article class="post">
+    <p class="muted"><time>2022-06-10</time> · <span data-i18n="post.ru"></span></p>
+    <h1>wpcf7.initForm is not a function или как исправить отправку форм в Elementor</h1>
+    <div class="body">
+<p class="wp-block-paragraph">Столкнулся с такой проблемой, что на сайтах построенных на Elementor при использовании Popup окон и плагина Contact Form 7, отключается ajax в них, а точнее он просто не загружается при открытии модального окна. Связано это с тем, что Elementor создает модальное окно на сайте при вызове его. В итоге при отправки формы пользователя перенаправляет на страницу с ID формы.</p>
+
+
+
+<!--more-->
+
+
+
+<p class="wp-block-paragraph">Чтоб это избежать, можно воспользоваться кодом ниже. Его надо установить в конце файла functions.php что находится в папке с вашей темой для сайта</p>
+
+
+
+<pre class="wp-block-code"><code lang="php" class="language-php">add_action( 'wp_footer', 'elementor_popup_cf7_fix' );
+
+function elementor_popup_cf7_fix() { ?>
+    &lt;script type='text/javascript'>
+        jQuery( document ).on( 'elementor/popup/show', () => {
+            for(var i = 0; i &lt; jQuery(".wpcf7-form").length ; i++) {
+                wpcf7.init(jQuery(".wpcf7-form")[i]);
+            }
+        });
+    &lt;/script>
+&lt;?php
+}</code></pre>
+</div>
+    <p><a class="btn" href="../index.html#articles" data-i18n="post.back"></a></p>
+  </article>
+</main>
+<footer class="foot"><span>© <span id="year"></span> alexandr.pw</span></footer>
+<script src="../js/app.js"></script>
+</body>
+</html>

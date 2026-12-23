@@ -1,0 +1,202 @@
+[
+ {
+  "slug": "cafe-in-cafe-glavobed-servis",
+  "year": "2021",
+  "ru": "Cafe in Cafe / ГлавОбед Сервис",
+  "en": "Cafe in Cafe / GlavObed Service",
+  "url": "http://cafeincafe.ru/",
+  "client": "Cafe in Cafe / ГлавОбед Сервис",
+  "tech": "Figma, WordPress, PHP, HTML, CSS, JS",
+  "img": "img/works/cafeincafe-768x768.png"
+ },
+ {
+  "slug": "termopechat",
+  "year": "2021",
+  "ru": "Термопечать",
+  "en": "Thermal printing",
+  "url": "",
+  "client": "",
+  "tech": "Photoshop, HTML / CSS / JS",
+  "img": "img/works/term_pech_prev.jpg"
+ },
+ {
+  "slug": "sonium",
+  "year": "2021",
+  "ru": "Сониум",
+  "en": "Sonium",
+  "url": "http://ortoform.ru/",
+  "client": "Сониум",
+  "tech": "Photoshop, WordPress / WooCommerce, PHP, HTML / CSS / JS",
+  "img": "img/works/martas_prev.jpg"
+ },
+ {
+  "slug": "angary-rossii",
+  "year": "2021",
+  "ru": "Ангары России",
+  "en": "Hangars of Russia",
+  "url": "http://rosangar.ru/",
+  "client": "Ангары России",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/ra_prev-1.jpg"
+ },
+ {
+  "slug": "redlex",
+  "year": "2021",
+  "ru": "RedLex",
+  "en": "RedLex",
+  "url": "http://redlex.ru/",
+  "client": "RedLex",
+  "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/redlex.jpg"
+ },
+ {
+  "slug": "klinika-lazernoj-hirurgii",
+  "year": "2021",
+  "ru": "Клиника лазерной хирургии",
+  "en": "Laser Surgery Clinic",
+  "url": "https://lasermedi.ru/",
+  "client": "Клиника лазерной хирургии",
+  "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/laser_medi.jpg"
+ },
+ {
+  "slug": "uslugi-spectehniki",
+  "year": "2021",
+  "ru": "Услуги спецтехники",
+  "en": "Special equipment services",
+  "url": "https://xn---74-iddlasdate3axxesic0cr.xn--p1ai/",
+  "client": "Услуги спецтехники",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/spec_tech.jpg"
+ },
+ {
+  "slug": "bitter-proizvodstvo-metallokonstrukcii",
+  "year": "2021",
+  "ru": "Bitter — производство металлоконструкции",
+  "en": "Bitter — metal structures",
+  "url": "http://plazma174.ru/metallokonstruktsii/",
+  "client": "Bitter - Изготовление металлоконструкций",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/Bitter-metall.jpg"
+ },
+ {
+  "slug": "bitter-uslugi-plazmennoj-rezki",
+  "year": "2021",
+  "ru": "Bitter — Услуги плазменной резки",
+  "en": "Bitter — plasma cutting",
+  "url": "http://plazma174.ru/",
+  "client": "Bitter - Плазменная резка",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/bitter_plazm.jpg"
+ },
+ {
+  "slug": "antidivan",
+  "year": "2021",
+  "ru": "Антидиван",
+  "en": "Antidivan",
+  "url": "http://xn--80aafhtb6af3b.xn--p1ai/",
+  "client": "Антидиван",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/antidivan.jpg"
+ },
+ {
+  "slug": "dezhurnyj-santehnik",
+  "year": "2021",
+  "ru": "Дежурный сантехник",
+  "en": "On-call plumber",
+  "url": "",
+  "client": "",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/plumber.jpg"
+ },
+ {
+  "slug": "spb-tranzit",
+  "year": "2021",
+  "ru": "СПБ Транзит",
+  "en": "SPB Transit",
+  "url": "http://pt178.ru/",
+  "client": "СПБ Транзит",
+  "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/taxi.jpg"
+ },
+ {
+  "slug": "dvoreckij",
+  "year": "2021",
+  "ru": "Дворецкий",
+  "en": "Butler",
+  "url": "",
+  "client": "",
+  "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/dvorec.jpg"
+ },
+ {
+  "slug": "dvs-gazel",
+  "year": "2021",
+  "ru": "ДВС Газель",
+  "en": "Gazelle engines",
+  "url": "http://xn-----6kcbbhhecnfxed8bi1a9f5j.xn--p1ai/",
+  "client": "ДВС Газель",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/dvs-1.jpg"
+ },
+ {
+  "slug": "reklamnoe-agentstvo-adept",
+  "year": "2021",
+  "ru": "Рекламное агентство Адепт",
+  "en": "Adept advertising agency",
+  "url": "http://adept174.ru/",
+  "client": "РА Адепт",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/adept.jpg"
+ },
+ {
+  "slug": "mikroskopy-zeiss",
+  "year": "2021",
+  "ru": "Микроскопы ZEISS",
+  "en": "ZEISS microscopes",
+  "url": "",
+  "client": "",
+  "tech": "Photoshop, WordPress, HTML / CSS / JS",
+  "img": "img/works/zeiss.jpg"
+ },
+ {
+  "slug": "uchetoff",
+  "year": "2021",
+  "ru": "Учетофф",
+  "en": "Uchetoff",
+  "url": "https://учетофф.рф",
+  "client": "Учетофф",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/uchetoff.jpg"
+ },
+ {
+  "slug": "dividis-led",
+  "year": "2021",
+  "ru": "Дивидис LED",
+  "en": "Dividis LED",
+  "url": "",
+  "client": "Дивидис",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/led-1.jpg"
+ },
+ {
+  "slug": "jurbjuro-812",
+  "year": "2021",
+  "ru": "ЮрБюро 812",
+  "en": "LawBureau 812",
+  "url": "http://urburo812.ru/",
+  "client": "ЮрБюро 812",
+  "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
+  "img": "img/works/urburo812-1.jpg"
+ },
+ {
+  "slug": "atmosfera",
+  "year": "2021",
+  "ru": "Атмосфера",
+  "en": "Atmosphera",
+  "url": "http://atmopro.ru",
+  "client": "НПО Атмосфера",
+  "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS, Bootstrap",
+  "img": "img/works/atmopro_2017-1.jpg"
+ }
+]

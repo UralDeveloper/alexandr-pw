@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACF | поле Область текста — alexandr.pw</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-base="../">
+<header class="head">
+  <a class="logo" href="../index.html">alexandr.pw</a>
+  <nav class="nav">
+    <a href="../index.html#work" data-i18n="nav.work"></a>
+    <a href="../index.html#articles" data-i18n="nav.articles"></a>
+    <a href="../index.html#clients" data-i18n="nav.clients"></a>
+    <a href="../index.html#contact" data-i18n="nav.contact"></a>
+  </nav>
+  <div class="lang" id="lang"></div>
+</header>
+<main>
+  <article class="post">
+    <p class="muted"><time>2021-05-13</time> · <span data-i18n="post.ru"></span></p>
+    <h1>ACF | поле Область текста</h1>
+    <div class="body">
+<p class="wp-block-paragraph">Поле Textarea создает базовое поле ввода текста, полезное для хранения простых (не стилизованных) абзацев текста для использования в вашей теме.</p>
+
+
+
+<!--more-->
+
+
+
+<div class="wp-block-image"><figure class="aligncenter"><img decoding="async" src="https://raw.githubusercontent.com/AdvancedCustomFields/docs/master/assets/acf-textarea-interface.png" alt="Поле Textarea, позволяющее ввести строку"/><figcaption>Интерфейс поля Textarea<br></figcaption></figure></div>
+
+
+
+<div class="wp-block-image"><figure class="aligncenter"><img decoding="async" src="https://raw.githubusercontent.com/AdvancedCustomFields/docs/master/assets/acf-textarea-settings.png" alt="Список настроек поля textarea для настройки поля textarea"/><figcaption>Настройки поля Textarea</figcaption></figure></div>
+
+
+
+<h2 class="wp-block-heading" id="settings">Настройки</h2>
+
+
+
+<ul class="wp-block-list"><li><strong>Значение по умолчанию</strong><br>Значение по умолчанию, отображаемое при создании нового сообщения.</li><li><strong>Текст-заполнитель</strong><br>Появляется внутри ввода, когда значение не существует.</li><li><strong>Ограничение символов</strong><br>Ограничивает допустимое количество символов.</li><li><strong>Строки</strong><br>Устанавливает высоту этого поля.</li><li><strong>Перевод строк</strong><br>Изменяет способ форматирования новых строк. При выборе «Автоматически добавлять параграфы» вокруг значения добавляются теги абзацев. Выбор «Автоматически добавлять <code>&lt;br></code>» преобразует любые новые строки в разрывы строк HTML. «Без форматирование» не будет преобразовывать <em>любые</em> тег и вы увидите любой HTML отображается как обычный текст похож на обычный контент.</li></ul>
+
+
+
+<h2 class="wp-block-heading" id="template-usage">Использование шаблона</h2>
+
+
+
+<h3 class="wp-block-heading">Отображаемое значение с автоматически добавленными параграфами.</h3>
+
+
+
+<p class="wp-block-paragraph">В этом примере показано, как отобразить поле Textarea с именем «product_description», когда &#171;автоматические параграфы&#187; параметр включен.</p>
+
+
+
+<pre class="wp-block-code"><code lang="php" class="language-php">&lt;h3&gt;Product Description&lt;/h3&gt;
+<strong>&lt;?php</strong> the_field('product_description'); <strong>?&gt;</strong></code></pre>
+</div>
+    <p><a class="btn" href="../index.html#articles" data-i18n="post.back"></a></p>
+  </article>
+</main>
+<footer class="foot"><span>© <span id="year"></span> alexandr.pw</span></footer>
+<script src="../js/app.js"></script>
+</body>
+</html>
