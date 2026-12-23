@@ -11,7 +11,7 @@
   },
   "hero": {
     "eyebrow": "Alexandr · Web developer",
-    "title": "WordPress websites that deliver results.",
+    "title": "WordPress sites that <em>sell</em>.",
     "lead": "I have been building websites since 2015 — dozens of projects for private clients and large companies. Design, front-end, development, SEO and advertising, turnkey.",
     "cta": "Discuss a project"
   },
@@ -23,5 +23,10 @@
     "back": "← All articles",
     "ru": "Article in Russian"
   },
-  "all": "All projects"
+  "all": "All projects",
+  "stats": {
+    "years": "years of experience",
+    "works": "projects in portfolio",
+    "posts": "articles on WordPress"
+  }
 }

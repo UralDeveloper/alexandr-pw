@@ -21,29 +21,37 @@
 
 <main id="top">
   <section class="hero">
+    <div class="blob"></div>
     <p class="eyebrow" data-i18n="hero.eyebrow"></p>
     <h1 data-i18n="hero.title"></h1>
     <p class="lead" data-i18n="hero.lead"></p>
     <a class="btn" href="#contact" data-i18n="hero.cta"></a>
+    <div class="stats">
+      <div><b id="sYears">0</b><span data-i18n="stats.years"></span></div>
+      <div><b id="sWorks">0</b><span data-i18n="stats.works"></span></div>
+      <div><b id="sPosts">0</b><span data-i18n="stats.posts"></span></div>
+    </div>
   </section>
 
+  <div class="marquee" aria-hidden="true"><div id="marq"></div></div>
+
   <section id="work">
-    <h2 data-i18n="nav.work"></h2>
+    <h2 class="rv"><span data-i18n="nav.work"></span><sup id="cW"></sup></h2>
     <div class="grid" id="works"></div>
   </section>
 
   <section id="articles">
-    <h2 data-i18n="nav.articles"></h2>
+    <h2 class="rv"><span data-i18n="nav.articles"></span><sup id="cP"></sup></h2>
     <ul class="list" id="posts"></ul>
   </section>
 
   <section id="clients">
-    <h2 data-i18n="nav.clients"></h2>
+    <h2 class="rv" data-i18n="nav.clients"></h2>
     <ul class="clients" id="clientList"></ul>
   </section>
 
   <section id="contact">
-    <h2 data-i18n="nav.contact"></h2>
+    <h2 class="rv" data-i18n="nav.contact"></h2>
     <p class="lead" data-i18n="contact.text"></p>
     <p><a class="big" href="mailto:ask@alexandr.pw">ask@alexandr.pw</a></p>
     <p class="muted"><span data-i18n="contact.phone"></span>: <a href="tel:+79811654023">+7 981 165-40-23</a></p>
@@ -52,6 +60,7 @@
 </main>
 
 <footer class="foot"><span>© <span id="year"></span> alexandr.pw</span></footer>
+<div class="cur" id="cur"></div>
 <script src="js/app.js"></script>
 </body>
 </html>
