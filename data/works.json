@@ -35,41 +35,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/termopechat/term_pech_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/termopechat/term_pech_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/termopechat/term_pech_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/termopechat/term_pech_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/termopechat/term_pech_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/termopechat/term_pech_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/termopechat/term_pech_7-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/termopechat/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -129,41 +94,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/sonium/martas_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/sonium/martas_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/sonium/martas_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/sonium/martas_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/sonium/martas_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/sonium/martas_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/sonium/martas_7-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/sonium/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -199,36 +129,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/angary-rossii/ra_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/angary-rossii/ra_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/angary-rossii/ra_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/angary-rossii/ra_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/angary-rossii/ra_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/angary-rossii/ra_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/angary-rossii/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -257,36 +157,6 @@
    "en": "An online catalogue of medical equipment for RedLex."
   },
   "gallery": [
-   {
-    "src": "img/projects/redlex/redlex_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/redlex/redlex_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/redlex/redlex_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/redlex/redlex_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/redlex/redlex_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/redlex/redlex_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
    {
     "src": "img/projects/redlex/extra/macbook.jpg",
     "w": 1600,
@@ -323,71 +193,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_7-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_8-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_9-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_10-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_11-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_12-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_13-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/klinika-lazernoj-hirurgii/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -416,31 +221,6 @@
    "en": "A special-equipment rental website in Chelyabinsk for Dividis."
   },
   "gallery": [
-   {
-    "src": "img/projects/uslugi-spectehniki/spec_tech_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/uslugi-spectehniki/spec_tech_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/uslugi-spectehniki/spec_tech_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/uslugi-spectehniki/spec_tech_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/uslugi-spectehniki/spec_tech_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
    {
     "src": "img/projects/uslugi-spectehniki/extra/main.jpg",
     "w": 1600,
@@ -471,31 +251,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -525,26 +280,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/bitter-uslugi-plazmennoj-rezki/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -573,41 +308,6 @@
    "en": "A one-page store for outdoor goods, «Antidivan»."
   },
   "gallery": [
-   {
-    "src": "img/projects/antidivan/antidivan_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/antidivan/antidivan_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/antidivan/antidivan_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/antidivan/antidivan_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/antidivan/antidivan_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/antidivan/antidivan_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/antidivan/antidivan_7-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
    {
     "src": "img/projects/antidivan/extra/macbook.jpg",
     "w": 1600,
@@ -644,36 +344,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/dezhurnyj-santehnik/plumber_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dezhurnyj-santehnik/plumber_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dezhurnyj-santehnik/plumber_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dezhurnyj-santehnik/plumber_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dezhurnyj-santehnik/plumber_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dezhurnyj-santehnik/plumber_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/dezhurnyj-santehnik/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -708,21 +378,6 @@
    "en": "A website recruiting drivers for Yandex, Bolt and Gett taxis."
   },
   "gallery": [
-   {
-    "src": "img/projects/spb-tranzit/taxi_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/spb-tranzit/taxi_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/spb-tranzit/taxi_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
    {
     "src": "img/projects/spb-tranzit/extra/macbook.jpg",
     "w": 1600,
@@ -765,21 +420,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/dvoreckij/dvorec_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvoreckij/dvorec_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvoreckij/dvorec_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/dvoreckij/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -815,46 +455,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/dvs-gazel/dvs_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvs-gazel/dvs_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvs-gazel/dvs_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvs-gazel/dvs_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvs-gazel/dvs_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvs-gazel/dvs_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvs-gazel/dvs_7-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dvs-gazel/dvs_8-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/dvs-gazel/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -883,21 +483,6 @@
    "en": "A refreshed website for the Adept advertising agency, built from a ready design."
   },
   "gallery": [
-   {
-    "src": "img/projects/reklamnoe-agentstvo-adept/adept_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/reklamnoe-agentstvo-adept/adept_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/reklamnoe-agentstvo-adept/adept_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
    {
     "src": "img/projects/reklamnoe-agentstvo-adept/extra/macbook.jpg",
     "w": 1600,
@@ -1054,21 +639,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/uchetoff/uchetoff_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/uchetoff/uchetoff_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/uchetoff/uchetoff_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/uchetoff/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -1110,21 +680,6 @@
   },
   "gallery": [
    {
-    "src": "img/projects/dividis-led/led_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dividis-led/led_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/dividis-led/led_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
     "src": "img/projects/dividis-led/extra/macbook.jpg",
     "w": 1600,
     "h": 864,
@@ -1153,21 +708,6 @@
    "en": "A site built from a ready design for LawBureau 812, a legal services company in Saint Petersburg."
   },
   "gallery": [
-   {
-    "src": "img/projects/jurbjuro-812/urburo812_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/jurbjuro-812/urburo812_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/jurbjuro-812/urburo812_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
    {
     "src": "img/projects/jurbjuro-812/extra/macbook.jpg",
     "w": 1600,
@@ -1209,61 +749,6 @@
    "en": "The task was to build a new, modern and unusual product catalogue. The design was provided and the project was delivered in two weeks."
   },
   "gallery": [
-   {
-    "src": "img/projects/atmosfera/screen_1-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_2-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_3-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_4-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_5-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_6-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_7-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_8-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_9-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_10-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
-   {
-    "src": "img/projects/atmosfera/screen_11-1024x1024.jpg",
-    "w": 640,
-    "h": 640
-   },
    {
     "src": "img/projects/atmosfera/extra/macbook.jpg",
     "w": 1600,

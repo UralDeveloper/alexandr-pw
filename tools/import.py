@@ -73,6 +73,8 @@ for p in json.loads(get(f'{API}/projects?per_page=100&_embed=wp:featuredmedia'))
         if l:
             gallery.append({'src': l, 'w': im['sizes'].get('large-width', im['width']) if u != im['url'] else im['width'],
                             'h': im['sizes'].get('large-height', im['height']) if u != im['url'] else im['height']})
+    # квадратные скриншоты из WP (коллажи с частями страниц) на сайт не берём
+    gallery = [g for g in gallery if not 0.8 < g['w'] / g['h'] < 1.25]
     gallery += EXTRA.get(p['slug'], [])
     desc = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', p['content']['rendered']))).strip()
     tech = ', '.join(s['device'] for s in (a.get('pj_services') or []))
