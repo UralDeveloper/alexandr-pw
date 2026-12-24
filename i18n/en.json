@@ -156,6 +156,8 @@
     "client": "Client",
     "tech": "Stack",
     "site": "Website",
-    "more": "Show {n} more"
+    "more": "Show {n} more",
+    "gallery": "Gallery",
+    "about": "About the project"
   }
 }
