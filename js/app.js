@@ -30,17 +30,20 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let firstRun=true;
 
 function splitWords(el){
-  let i=0;
+  let i=0,last=null;
   (function walk(n){
     [...n.childNodes].forEach(c=>{
       if(c.nodeType===3){
+        /* знак препинания сразу после слова приклеиваем к нему, иначе он переносится на новую строку */
+        const m=c.previousSibling&&last&&c.textContent.match(/^[.,!?…:;»)"]+/);
+        if(m){last.append(m[0]);c.textContent=c.textContent.slice(m[0].length)}
         const f=document.createDocumentFragment();
         c.textContent.split(/([ \t\n]+)/).forEach(t=>{
           if(!t)return;
           if(/^[ \t\n]+$/.test(t)){f.append(' ');return}
           const w=document.createElement('span');w.className='w';
           const s=document.createElement('span');s.textContent=t;s.style.setProperty('--i',i++);
-          w.append(s);f.append(w);
+          w.append(s);f.append(w);last=s;
         });
         c.replaceWith(f);
       }else if(c.nodeType===1)walk(c);
