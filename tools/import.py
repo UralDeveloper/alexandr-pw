@@ -82,17 +82,35 @@ for p in json.loads(get(f'{API}/projects?per_page=100&_embed=wp:featuredmedia'))
 (R / 'data').mkdir(exist_ok=True)
 (R / 'data' / 'works.json').write_text(json.dumps(works, ensure_ascii=False, indent=1))
 (R / 'projects').mkdir(exist_ok=True)
-def shot(g, alt):
-    img = '<img src="../%s" width="%d" height="%d" alt="%s" loading="lazy">' % (g['src'], g['w'], g['h'], html.escape(alt))
+def kind(g):
+    r = g['w'] / g['h']
     if g.get('tall', g['h'] > g['w'] * 1.8):
-        return '<div class="shot scr%s">%s</div>' % (' narrow' if g['w'] < 480 else '', img)
-    return img.replace('<img ', '<img class="shot" ', 1)
+        return 'phone' if g['w'] < 480 else 'win scroll'
+    return 'sq' if 0.8 < r < 1.25 else 'win'
+
+def item(g, alt, k, hidden):
+    img = '<img src="../%s" width="%d" height="%d" alt="%s" loading="lazy">' % (g['src'], g['w'], g['h'], html.escape(alt))
+    cls = ' more' if hidden else ''
+    if k == 'phone':
+        return '<figure class="it phone%s"><div class="vp">%s</div></figure>' % (cls, img)
+    if k == 'sq':
+        return '<figure class="it sq%s">%s</figure>' % (cls, img)
+    return '<figure class="it %s%s"><div class="bar"><i></i><i></i><i></i></div><div class="vp">%s</div></figure>' % (k, cls, img)
 
 ptpl = (R / 'tools' / 'project.tpl.html').read_text()
+SHOW = 6
 for w in works:
-    imgs = ''.join(shot(g, w['ru']) for g in w['gallery'])
+    items = list(w['gallery'])
+    cover = next((g for g in items if 'macbook' in g['src']), None)
+    if cover is None:
+        cover = next((g for g in items if g['w'] / g['h'] > 1.2 and not g.get('tall')), None)
+    if cover:
+        items.remove(cover)
+    body = ''.join(item(g, w['ru'], kind(g), i >= SHOW) for i, g in enumerate(items))
+    cov = ('<div class="cover"><img src="../%s" width="%d" height="%d" alt="%s"></div>' % (cover['src'], cover['w'], cover['h'], html.escape(w['ru']))) if cover else ''
+    more = ('<div class="morewrap"><button class="btn ghost" id="more" data-n="%d"></button></div>' % (len(items) - SHOW)) if len(items) > SHOW else ''
     (R / 'projects' / f"{w['slug']}.html").write_text(
-        ptpl.replace('{{slug}}', w['slug']).replace('{{title}}', html.escape(w['ru'])).replace('{{desc}}', html.escape(w['desc']['ru'])).replace('{{gallery}}', imgs))
+        ptpl.replace('{{slug}}', w['slug']).replace('{{title}}', html.escape(w['ru'])).replace('{{desc}}', html.escape(w['desc']['ru'])).replace('{{cover}}', cov).replace('{{gallery}}', body).replace('{{more}}', more))
 
 posts = []
 (R / 'articles').mkdir(exist_ok=True)

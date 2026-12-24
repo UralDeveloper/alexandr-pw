@@ -22,12 +22,14 @@
 <main>
   <article class="proj">
     <section class="phead">
-      <p class="tag" data-i18n="project.tag"></p>
       <h1 data-i18n="project.h1">{{title}}</h1>
       <p class="lead" data-i18n="project.lead">{{desc}}</p>
       <div class="btns" id="pbtns"></div>
     </section>
+    {{cover}}
+    <dl class="facts" id="facts"></dl>
     <div class="gallery">{{gallery}}</div>
+    {{more}}
     <nav class="pn" id="pn"></nav>
   </article>
 </main>

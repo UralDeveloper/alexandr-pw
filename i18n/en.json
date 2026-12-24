@@ -151,6 +151,11 @@
     "visit": "Visit website",
     "be": "View on Behance",
     "prev": "Previous",
-    "next": "Next"
+    "next": "Next",
+    "year": "Year",
+    "client": "Client",
+    "tech": "Stack",
+    "site": "Website",
+    "more": "Show {n} more"
   }
 }
