@@ -196,4 +196,7 @@ h1,h2,.nav,.lang,.btn,.logo,.big,.links a,.kv,.list time,.stg span,.marquee span
 .pn .nx{text-align:right}
 .pn .all{color:var(--blue);font-size:15px}
 @media(max-width:640px){.pn{grid-template-columns:1fr 1fr}.pn .all{grid-column:1/-1;order:3;text-align:center}}
-.gallery .shot.tall{max-width:360px;margin:0 auto}
+/* длинные макеты: прокручиваемый экран 16:10 */
+.gallery .shot.scr{aspect-ratio:16/10;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.gallery .shot.scr img{display:block;width:100%;height:auto}
+.gallery .shot.scr.narrow{max-width:360px;margin:0 auto;aspect-ratio:9/16}

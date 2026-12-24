@@ -68,6 +68,48 @@
     "src": "img/projects/termopechat/term_pech_7-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/termopechat/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/termopechat/extra/main.jpg",
+    "w": 1600,
+    "h": 2876,
+    "tall": false
+   },
+   {
+    "src": "img/projects/termopechat/extra/medals.jpg",
+    "w": 1600,
+    "h": 7856,
+    "tall": true
+   },
+   {
+    "src": "img/projects/termopechat/extra/signs.jpg",
+    "w": 1600,
+    "h": 5832,
+    "tall": true
+   },
+   {
+    "src": "img/projects/termopechat/extra/badges.jpg",
+    "w": 1600,
+    "h": 7260,
+    "tall": true
+   },
+   {
+    "src": "img/projects/termopechat/extra/plates.jpg",
+    "w": 1600,
+    "h": 6384,
+    "tall": true
+   },
+   {
+    "src": "img/projects/termopechat/extra/blog.jpg",
+    "w": 1600,
+    "h": 1426,
+    "tall": false
    }
   ],
   "tech": "Photoshop, HTML / CSS / JS",
@@ -120,6 +162,24 @@
     "src": "img/projects/sonium/martas_7-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/sonium/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/sonium/extra/main.jpg",
+    "w": 1600,
+    "h": 7256,
+    "tall": true
+   },
+   {
+    "src": "img/projects/sonium/extra/card.jpg",
+    "w": 1600,
+    "h": 4600,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress / WooCommerce, PHP, HTML / CSS / JS",
@@ -167,6 +227,18 @@
     "src": "img/projects/angary-rossii/ra_6-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/angary-rossii/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/angary-rossii/extra/main.jpg",
+    "w": 1400,
+    "h": 4214,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -214,6 +286,24 @@
     "src": "img/projects/redlex/redlex_6-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/redlex/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/redlex/extra/main.jpg",
+    "w": 1600,
+    "h": 4342,
+    "tall": true
+   },
+   {
+    "src": "img/projects/redlex/extra/catalog.jpg",
+    "w": 1600,
+    "h": 2894,
+    "tall": true
    }
   ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
@@ -296,6 +386,18 @@
     "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_13-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/extra/main.jpg",
+    "w": 1440,
+    "h": 7086,
+    "tall": true
    }
   ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
@@ -338,6 +440,18 @@
     "src": "img/projects/uslugi-spectehniki/spec_tech_5-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/uslugi-spectehniki/extra/main.jpg",
+    "w": 1600,
+    "h": 2304,
+    "tall": false
+   },
+   {
+    "src": "img/projects/uslugi-spectehniki/extra/service.jpg",
+    "w": 1600,
+    "h": 4978,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -380,6 +494,18 @@
     "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_5-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/extra/main.jpg",
+    "w": 1600,
+    "h": 8526,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -417,6 +543,18 @@
     "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_2-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/extra/main.jpg",
+    "w": 1600,
+    "h": 6294,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -469,6 +607,24 @@
     "src": "img/projects/antidivan/antidivan_7-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/antidivan/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/antidivan/extra/main.jpg",
+    "w": 1600,
+    "h": 2720,
+    "tall": false
+   },
+   {
+    "src": "img/projects/antidivan/extra/page.jpg",
+    "w": 1600,
+    "h": 7658,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -516,6 +672,24 @@
     "src": "img/projects/dezhurnyj-santehnik/plumber_6-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/extra/main.jpg",
+    "w": 1600,
+    "h": 8904,
+    "tall": true
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/extra/page-1.jpg",
+    "w": 1600,
+    "h": 8530,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -548,6 +722,30 @@
     "src": "img/projects/spb-tranzit/taxi_3-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/spb-tranzit/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/spb-tranzit/extra/home.jpg",
+    "w": 1440,
+    "h": 900,
+    "tall": false
+   },
+   {
+    "src": "img/projects/spb-tranzit/extra/brand.jpg",
+    "w": 1440,
+    "h": 2018,
+    "tall": false
+   },
+   {
+    "src": "img/projects/spb-tranzit/extra/single.jpg",
+    "w": 1440,
+    "h": 2018,
+    "tall": false
    }
   ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
@@ -580,6 +778,24 @@
     "src": "img/projects/dvoreckij/dvorec_3-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/dvoreckij/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/dvoreckij/extra/desktop.jpg",
+    "w": 1366,
+    "h": 3210,
+    "tall": true
+   },
+   {
+    "src": "img/projects/dvoreckij/extra/account.jpg",
+    "w": 1366,
+    "h": 1456,
+    "tall": false
    }
   ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
@@ -637,6 +853,18 @@
     "src": "img/projects/dvs-gazel/dvs_8-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/dvs-gazel/extra/main.jpg",
+    "w": 1600,
+    "h": 9226,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -669,6 +897,30 @@
     "src": "img/projects/reklamnoe-agentstvo-adept/adept_3-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/reklamnoe-agentstvo-adept/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/reklamnoe-agentstvo-adept/extra/main.jpg",
+    "w": 1600,
+    "h": 4566,
+    "tall": true
+   },
+   {
+    "src": "img/projects/reklamnoe-agentstvo-adept/extra/page-2.jpg",
+    "w": 1600,
+    "h": 4350,
+    "tall": true
+   },
+   {
+    "src": "img/projects/reklamnoe-agentstvo-adept/extra/page-8.jpg",
+    "w": 1600,
+    "h": 3384,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -771,6 +1023,18 @@
     "src": "img/projects/mikroskopy-zeiss/zeiss-home_17.png",
     "w": 925,
     "h": 483
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/extra/home.jpg",
+    "w": 925,
+    "h": 8190,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, HTML / CSS / JS",
@@ -803,6 +1067,30 @@
     "src": "img/projects/uchetoff/uchetoff_3-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/uchetoff/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/uchetoff/extra/page-1.jpg",
+    "w": 1600,
+    "h": 2582,
+    "tall": false
+   },
+   {
+    "src": "img/projects/uchetoff/extra/page-2.jpg",
+    "w": 1600,
+    "h": 5558,
+    "tall": true
+   },
+   {
+    "src": "img/projects/uchetoff/extra/mobile.jpg",
+    "w": 320,
+    "h": 14782,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -835,6 +1123,18 @@
     "src": "img/projects/dividis-led/led_3-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/dividis-led/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/dividis-led/extra/main.jpg",
+    "w": 1600,
+    "h": 7176,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
@@ -867,6 +1167,30 @@
     "src": "img/projects/jurbjuro-812/urburo812_3-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/jurbjuro-812/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/jurbjuro-812/extra/main.jpg",
+    "w": 1600,
+    "h": 6282,
+    "tall": true
+   },
+   {
+    "src": "img/projects/jurbjuro-812/extra/services.jpg",
+    "w": 1600,
+    "h": 4210,
+    "tall": true
+   },
+   {
+    "src": "img/projects/jurbjuro-812/extra/blog.jpg",
+    "w": 1600,
+    "h": 1542,
+    "tall": false
    }
   ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
@@ -939,6 +1263,30 @@
     "src": "img/projects/atmosfera/screen_11-1024x1024.jpg",
     "w": 640,
     "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/extra/macbook.jpg",
+    "w": 1600,
+    "h": 864,
+    "tall": false
+   },
+   {
+    "src": "img/projects/atmosfera/extra/company.jpg",
+    "w": 1600,
+    "h": 5644,
+    "tall": true
+   },
+   {
+    "src": "img/projects/atmosfera/extra/card.jpg",
+    "w": 1600,
+    "h": 13324,
+    "tall": true
+   },
+   {
+    "src": "img/projects/atmosfera/extra/catalog.jpg",
+    "w": 1600,
+    "h": 5644,
+    "tall": true
    }
   ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS, Bootstrap",

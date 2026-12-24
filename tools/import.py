@@ -55,6 +55,10 @@ def pick(im):
     sz = im.get('sizes', {})
     return sz.get('large') or im['url']
 
+EXTRA = {}
+if (R / 'data' / 'extra.json').exists():
+    EXTRA = json.loads((R / 'data' / 'extra.json').read_text())
+
 works = []
 for p in json.loads(get(f'{API}/projects?per_page=100&_embed=wp:featuredmedia')):
     a = p.get('acf') or {}
@@ -69,6 +73,7 @@ for p in json.loads(get(f'{API}/projects?per_page=100&_embed=wp:featuredmedia'))
         if l:
             gallery.append({'src': l, 'w': im['sizes'].get('large-width', im['width']) if u != im['url'] else im['width'],
                             'h': im['sizes'].get('large-height', im['height']) if u != im['url'] else im['height']})
+    gallery += EXTRA.get(p['slug'], [])
     desc = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', p['content']['rendered']))).strip()
     tech = ', '.join(s['device'] for s in (a.get('pj_services') or []))
     works.append({'slug': p['slug'], 'year': p['date'][:4], 'ru': html.unescape(p['title']['rendered']),
@@ -77,9 +82,15 @@ for p in json.loads(get(f'{API}/projects?per_page=100&_embed=wp:featuredmedia'))
 (R / 'data').mkdir(exist_ok=True)
 (R / 'data' / 'works.json').write_text(json.dumps(works, ensure_ascii=False, indent=1))
 (R / 'projects').mkdir(exist_ok=True)
+def shot(g, alt):
+    img = '<img src="../%s" width="%d" height="%d" alt="%s" loading="lazy">' % (g['src'], g['w'], g['h'], html.escape(alt))
+    if g.get('tall', g['h'] > g['w'] * 1.8):
+        return '<div class="shot scr%s">%s</div>' % (' narrow' if g['w'] < 480 else '', img)
+    return img.replace('<img ', '<img class="shot" ', 1)
+
 ptpl = (R / 'tools' / 'project.tpl.html').read_text()
 for w in works:
-    imgs = ''.join(f'<img class="shot{" tall" if g["h"]>g["w"]*1.6 else ""}" src="../{g["src"]}" width="{g["w"]}" height="{g["h"]}" alt="{html.escape(w["ru"])}" loading="lazy">' for g in w['gallery'])
+    imgs = ''.join(shot(g, w['ru']) for g in w['gallery'])
     (R / 'projects' / f"{w['slug']}.html").write_text(
         ptpl.replace('{{slug}}', w['slug']).replace('{{title}}', html.escape(w['ru'])).replace('{{desc}}', html.escape(w['desc']['ru'])).replace('{{gallery}}', imgs))
 
