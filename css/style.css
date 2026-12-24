@@ -177,7 +177,8 @@ h1 em .w>span{background:linear-gradient(90deg,#0071e3,#8e44ff 60%,#ff6a3d);-web
 /* переносы и аккуратные строки */
 body{overflow-wrap:break-word;word-break:normal}
 p,li,.lead,.post .body,.card p,.svc span,.tl p,.nl em{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3;text-wrap:pretty}
-h1,h2,h3,.lead,.big-p,.nl b,.list span,.card h3,.tag{text-wrap:balance}
+h3,.lead,.big-p,.nl b,.list span,.card h3,.tag{text-wrap:balance}
+h1,h2{text-wrap:wrap}
 h1,h2,.nav,.lang,.btn,.logo,.big,.links a,.kv,.list time,.stg span,.marquee span{-webkit-hyphens:manual;hyphens:manual}
 .links a,.big,.btn,.nav a,.logo,.list time{white-space:nowrap}
 .big{white-space:normal;overflow-wrap:anywhere}
