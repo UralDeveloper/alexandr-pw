@@ -30,16 +30,15 @@ function splitWords(el){
 }
 
 async function load(l){
-  const [d,works,posts]=await Promise.all([J(`i18n/${l}.json`),$('#works')?J('data/works.json'):0,$('#posts')?J('data/posts.json'):0]);
+  const page=document.body.dataset.page;
+  const [d,works,posts]=await Promise.all([J(`i18n/${l}.json`),$('#works,#sWorks,#svc')?J('data/works.json'):0,$('#posts,#sPosts')?J('data/posts.json'):0]);
   document.documentElement.lang=l;
   localStorage.setItem('lang',l);
-  if($('#works')){
-    document.title=d.meta.title;
-    document.querySelector('meta[name=description]').content=d.meta.description;
-  }
+  const pm=d.pages&&d.pages[page];
+  if(pm){document.title=pm.title;document.querySelector('meta[name=description]').content=pm.description}
   $$('[data-i18n]').forEach(e=>e.innerHTML=get(d,e.dataset.i18n)||'');
   if(!reduce)$$('h1[data-i18n]').forEach(splitWords);
-  if(works){
+  if(works&&$('#works')){
     $('#works').innerHTML=works.map((w,i)=>{
       const t=esc(w[l]),a=w.url?`href="${esc(w.url)}" target="_blank" rel="noopener"`:'';
       return `<a class="card rv" ${a}><div class="pic"><span class="num">${String(i+1).padStart(2,'0')}</span>${w.url?'<span class="arrow">↗</span>':''}${w.img?`<img src="${w.img}" alt="${t}" loading="lazy">`:''}</div><h3>${t}</h3><p>${esc(w.tech)} · ${w.year}</p></a>`}).join('');
@@ -48,10 +47,12 @@ async function load(l){
       .map(w=>{const n=esc(l==='ru'?w.client.split(' - ')[0]:w.en.split(' — ')[0]);return `<a ${w.url?`href="${esc(w.url)}" target="_blank" rel="noopener"`:''}><span>${n}</span></a>`});
     const half=Math.ceil(cl.length/2),r1=cl.slice(0,half).join(''),r2=cl.slice(half).join('');
     $('#cl1').innerHTML=r1+r1+r1+r1;$('#cl2').innerHTML=r2+r2+r2+r2+r2;
+    $('#cW').textContent=String(works.length).padStart(2,'0')+' / projects';
+  }
+  if(works&&$('#marq')){
     const tech=[...new Set(works.flatMap(w=>w.tech.split(', ')).filter(Boolean))];
     const row=tech.map(t=>`<span>${esc(t)}</span>`).join('');
     $('#marq').innerHTML=row+row;
-    $('#cW').textContent=String(works.length).padStart(2,'0')+' projects';
     $('#tW').textContent=works.length;
     if(firstRun){
       const withImg=works.filter(w=>w.img);
@@ -59,16 +60,17 @@ async function load(l){
       count('#sWorks',works.length);count('#sYears',new Date().getFullYear()-2015);count('#sPosts',posts?posts.length:9);
     }
   }
+  if(works&&$('#svc'))resume(d,works,l);
   if(posts){
-    $('#posts').innerHTML=posts.map(p=>`<li class="rv"><a href="articles/${p.slug}.html"><time>${p.date}</time><span>${esc(p.title)}</span></a></li>`).join('');
-    $('#cP').textContent=String(posts.length).padStart(2,'0')+' posts';
+    if($('#posts'))$('#posts').innerHTML=posts.map(p=>`<li class="rv"><a href="articles/${p.slug}.html"><time>${p.date}</time><span>${esc(p.title)}</span></a></li>`).join('');
+    if($('#cP'))$('#cP').textContent=String(posts.length).padStart(2,'0')+' / posts';
   }
   $('#lang').innerHTML=LANGS.map(x=>`<button class="${x===l?'on':''}" data-l="${x}">${x}</button>`).join('');
   $$('#lang button').forEach(b=>b.onclick=()=>load(b.dataset.l));
   firstRun=false;
   reveal();tilt();
 }
-$('#year').textContent=new Date().getFullYear();
+if($('#year'))$('#year').textContent=new Date().getFullYear();
 
 function count(sel,to){const e=$(sel);if(!e)return;const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1400);e.textContent=Math.round(to*(1-Math.pow(1-k,4)));if(k<1)requestAnimationFrame(f)})(t0)}
 
@@ -112,3 +114,12 @@ addEventListener('resize',frame);
 const hero=$('#hero');
 if(hero&&!reduce)hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--mx',e.clientX-r.left+'px');hero.style.setProperty('--my',e.clientY-r.top+'px')});
 load(lang).then(frame);
+
+function resume(d,works,l){
+  const r=d.resume;
+  $('#svc').innerHTML=r.services.map(x=>`<div><b>${x.t}</b><span>${x.d}</span></div>`).join('');
+  $('#stack').innerHTML=r.stack.map(g=>`<div class="stg"><h4>${g.t}</h4>${g.i.map(i=>`<span>${i}</span>`).join('')}</div>`).join('');
+  const by={};works.forEach(w=>(by[w.year]=by[w.year]||[]).push(w[l]));
+  $('#tl').innerHTML=Object.keys(by).sort().reverse().map(y=>`<div><b>${y}</b><p><strong>${by[y].length} ${r.projects}:</strong> ${by[y].map(esc).join(', ')}</p></div>`).join('');
+  const pb=$('#print');if(pb)pb.onclick=()=>print();
+}

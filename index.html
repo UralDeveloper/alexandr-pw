@@ -3,23 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alexandr — разработка сайтов на WordPress</title>
-<meta name="description" content="Сайты, интерфейсы и цифровые продукты.">
+<title>Alexandr</title>
+<meta name="description" content="">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-page="home" data-base="">
 <div id="prog"></div>
 <header class="head">
-  <a class="logo" href="#top">alexandr.pw</a>
+  <a class="logo" href="index.html">alexandr.pw</a>
   <nav class="nav">
-    <a href="#work" data-i18n="nav.work"></a>
-    <a href="#articles" data-i18n="nav.articles"></a>
-    <a href="#clients" data-i18n="nav.clients"></a>
-    <a href="#contact" data-i18n="nav.contact"></a>
+    <a href="portfolio.html" data-i18n="nav.work"></a>
+    <a href="blog.html" data-i18n="nav.articles"></a>
+    <a href="resume.html" data-i18n="nav.resume"></a>
+    <a href="index.html#contact" data-i18n="nav.contact"></a>
   </nav>
   <div class="lang" id="lang"></div>
 </header>
-
 <main id="top">
   <section class="hero" id="hero">
     <div class="float glass term" data-s="-.12"><i></i><i></i><i></i><pre><b>$</b> wp site --since=2015
@@ -35,38 +34,34 @@
     <p class="lead" data-i18n="hero.lead"></p>
     <div class="btns">
       <a class="btn" href="#contact" data-i18n="hero.cta"></a>
-      <a class="btn ghost" href="#work" data-i18n="nav.work"></a>
+      <a class="btn ghost" href="portfolio.html" data-i18n="nav.work"></a>
     </div>
     <div class="scroll">scroll</div>
   </section>
 
-  <div class="stats">
-    <div class="stat glass rv"><b id="sYears">0</b><span data-i18n="stats.years"></span></div>
-    <div class="stat glass rv"><b id="sWorks">0</b><span data-i18n="stats.works"></span></div>
-    <div class="stat glass rv"><b id="sPosts">0</b><span data-i18n="stats.posts"></span></div>
-  </div>
+  <section class="about">
+    <div class="about-grid">
+      <div class="rv"><small class="mono acc">// about</small><h2 data-i18n="about.h2"></h2></div>
+      <div class="rv"><p class="big-p" data-i18n="about.p1"></p><p class="muted" data-i18n="about.p2"></p></div>
+    </div>
+    <div class="stats">
+      <div class="stat glass rv"><b id="sYears">0</b><span data-i18n="stats.years"></span></div>
+      <div class="stat glass rv"><b id="sWorks">0</b><span data-i18n="stats.works"></span></div>
+      <div class="stat glass rv"><b id="sPosts">0</b><span data-i18n="stats.posts"></span></div>
+    </div>
+  </section>
 
   <div class="marquee" aria-hidden="true"><div id="marq"></div></div>
 
-  <section id="work">
-    <div class="sh rv"><div><small>// 01</small><h2 data-i18n="nav.work"></h2></div><span class="cnt" id="cW"></span></div>
-    <div class="grid" id="works"></div>
-  </section>
-
-  <section id="articles">
-    <div class="sh rv"><div><small>// 02</small><h2 data-i18n="nav.articles"></h2></div><span class="cnt" id="cP"></span></div>
-    <ul class="list" id="posts"></ul>
-  </section>
-
-  <section id="clients">
-    <div class="sh rv"><div><small>// 03</small><h2 data-i18n="nav.clients"></h2></div></div>
-    <div class="marquee cl"><div id="cl1"></div></div>
-    <div class="marquee cl rev"><div id="cl2"></div></div>
+  <section class="nlinks">
+    <a class="nl rv" href="portfolio.html"><span class="n">01</span><b data-i18n="links.work.t"></b><em data-i18n="links.work.d"></em><i>↗</i></a>
+    <a class="nl rv" href="blog.html"><span class="n">02</span><b data-i18n="links.blog.t"></b><em data-i18n="links.blog.d"></em><i>↗</i></a>
+    <a class="nl rv" href="resume.html"><span class="n">03</span><b data-i18n="links.resume.t"></b><em data-i18n="links.resume.d"></em><i>↗</i></a>
   </section>
 
   <section id="contact">
     <div class="cta rv">
-      <small class="mono" style="opacity:.6">// 04</small>
+      <small class="mono" style="opacity:.6">// contact</small>
       <h2 data-i18n="nav.contact"></h2>
       <p class="lead" data-i18n="contact.text"></p>
       <a class="big" href="mailto:ask@alexandr.pw">ask@alexandr.pw</a>
@@ -80,7 +75,6 @@
     </div>
   </section>
 </main>
-
 <footer class="foot"><span>© <span id="year"></span> alexandr.pw</span><span>WordPress · since 2015</span></footer>
 <script src="js/app.js"></script>
 </body>

@@ -7,7 +7,8 @@
     "work": "Work",
     "articles": "Articles",
     "clients": "Clients",
-    "contact": "Contact"
+    "contact": "Contact",
+    "resume": "Résumé"
   },
   "hero": {
     "eyebrow": "Alexandr · Web developer",
@@ -28,5 +29,118 @@
     "years": "years of experience",
     "works": "projects in portfolio",
     "posts": "articles on WordPress"
+  },
+  "pages": {
+    "home": {
+      "title": "Alexandr — WordPress web development",
+      "description": "Turnkey WordPress websites, advertising and SEO."
+    },
+    "portfolio": {
+      "title": "Portfolio — Alexandr",
+      "description": "Projects: WordPress websites, online stores, landing pages."
+    },
+    "blog": {
+      "title": "Blog — Alexandr",
+      "description": "Articles on WordPress, ACF, SwiperJS and front-end."
+    },
+    "resume": {
+      "title": "Résumé — Alexandr",
+      "description": "Web developer, WordPress since 2015."
+    }
+  },
+  "about": {
+    "h2": "About me in short",
+    "p1": "I am Alexandr. Since 2015 I build WordPress websites — from design and front-end to launch, SEO and advertising.",
+    "p2": "I work with private clients and large companies. I take a project end-to-end or just a part: mockups, development, improvements, promotion. Fair price and clear deadlines."
+  },
+  "links": {
+    "work": {
+      "t": "Portfolio",
+      "d": "Websites, stores and landing pages"
+    },
+    "blog": {
+      "t": "Blog",
+      "d": "Notes on WordPress and front-end"
+    },
+    "resume": {
+      "t": "Résumé",
+      "d": "Experience, services and stack"
+    }
+  },
+  "portfolio": {
+    "tag": "// portfolio",
+    "h1": "Projects I am <em>proud of</em>.",
+    "lead": "Selected work over the years: corporate sites, online stores, landing pages."
+  },
+  "blog": {
+    "tag": "// blog",
+    "h1": "A <em>developer's</em> blog.",
+    "lead": "Short notes on WordPress, ACF and front-end — things that proved useful at work."
+  },
+  "resume": {
+    "tag": "// résumé",
+    "h1": "Résumé: <em>Alexandr</em>.",
+    "lead": "Experience, services and technologies.",
+    "role": "Web developer · WordPress",
+    "print": "Save as PDF",
+    "s1": "// profile",
+    "s2": "// services",
+    "s3": "// stack",
+    "s4": "// projects by year",
+    "summary": "I develop and promote WordPress websites since 2015. I cover the full cycle: design, front-end, development, integrations, SEO and advertising setup. I have worked with private clients and companies from various industries.",
+    "services": [
+      {
+        "t": "Turnkey websites",
+        "d": "Corporate sites, landing pages, online stores on WordPress and WooCommerce."
+      },
+      {
+        "t": "Design & front-end",
+        "d": "Figma and Photoshop mockups, responsive layout, custom themes."
+      },
+      {
+        "t": "SEO & ads",
+        "d": "Technical optimisation, structure, ad campaign setup."
+      },
+      {
+        "t": "Improvements & support",
+        "d": "Edits, integrations, speed-up, bug fixing."
+      }
+    ],
+    "stack": [
+      {
+        "t": "CMS & backend",
+        "i": [
+          "WordPress",
+          "WooCommerce",
+          "PHP",
+          "ACF",
+          "Elementor"
+        ]
+      },
+      {
+        "t": "Frontend",
+        "i": [
+          "HTML / CSS / JS",
+          "SwiperJS",
+          "Next.js",
+          "Nuxt"
+        ]
+      },
+      {
+        "t": "Design",
+        "i": [
+          "Figma",
+          "Photoshop"
+        ]
+      },
+      {
+        "t": "Marketing",
+        "i": [
+          "SEO",
+          "Yandex Direct"
+        ]
+      }
+    ],
+    "projects": "projects"
   }
 }
