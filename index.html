@@ -7,7 +7,7 @@
 <meta name="description" content="">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-page="home" data-base="">
+<body class="home" data-page="home" data-base="">
 <div id="prog"></div>
 <header class="head">
   <a class="logo" href="index.html">alexandr.pw</a>
@@ -15,67 +15,51 @@
     <a href="portfolio.html" data-i18n="nav.work"></a>
     <a href="blog.html" data-i18n="nav.articles"></a>
     <a href="resume.html" data-i18n="nav.resume"></a>
-    <a href="index.html#contact" data-i18n="nav.contact"></a>
+    <a href="#contact-line" data-i18n="nav.contact"></a>
   </nav>
   <div class="lang" id="lang"></div>
 </header>
-<main id="top">
-  <section class="hero" id="hero">
-    <div class="float glass term" data-s="-.12"><i></i><i></i><i></i><pre><b>$</b> wp site --since=2015
+<main class="one" id="hero">
+  <div class="one-top">
+    <div class="one-text">
+      <p class="tag" data-i18n="hero.eyebrow"></p>
+      <h1 data-i18n="hero.title"></h1>
+      <p class="lead" data-i18n="about.p1"></p>
+      <div class="mini-stats mono">
+        <span><b id="sYears">0</b> <i data-i18n="stats.years"></i></span>
+        <span><b id="sWorks">0</b> <i data-i18n="stats.works"></i></span>
+        <span><b id="sPosts">0</b> <i data-i18n="stats.posts"></i></span>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="float glass term" style="--d:14"><i></i><i></i><i></i><pre><b>$</b> wp site --since=2015
 <u>✓</u> <span id="tW">20</span> projects shipped
 <u>✓</u> design · code · seo · ads
 <b>$</b> <span class="caret"></span></pre></div>
-    <div class="float glass chip c1" data-s="-.28">WordPress</div>
-    <div class="float glass chip c2" data-s="-.2">Figma → HTML</div>
-    <div class="float glass shot s1" data-s="-.35" id="sh1"></div>
-    <div class="float glass shot s2" data-s="-.5" id="sh2"></div>
-    <p class="tag" data-i18n="hero.eyebrow"></p>
-    <h1 data-i18n="hero.title"></h1>
-    <p class="lead" data-i18n="hero.lead"></p>
-    <div class="btns">
-      <a class="btn" href="#contact" data-i18n="hero.cta"></a>
-      <a class="btn ghost" href="portfolio.html" data-i18n="nav.work"></a>
+      <div class="float glass shot s1" style="--d:26" id="sh1"></div>
+      <div class="float glass shot s2" style="--d:40" id="sh2"></div>
+      <div class="float glass chip c1" style="--d:34">WordPress</div>
+      <div class="float glass chip c2" style="--d:22">Figma → HTML</div>
     </div>
-    <div class="scroll">scroll</div>
-  </section>
+  </div>
 
-  <section class="about">
-    <div class="about-grid">
-      <div class="rv"><small class="mono acc">// about</small><h2 data-i18n="about.h2"></h2></div>
-      <div class="rv"><p class="big-p" data-i18n="about.p1"></p><p class="muted" data-i18n="about.p2"></p></div>
+  <nav class="nlinks">
+    <a class="nl" href="portfolio.html"><span class="n">01</span><b data-i18n="links.work.t"></b><em data-i18n="links.work.d"></em><i>↗</i></a>
+    <a class="nl" href="blog.html"><span class="n">02</span><b data-i18n="links.blog.t"></b><em data-i18n="links.blog.d"></em><i>↗</i></a>
+    <a class="nl" href="resume.html"><span class="n">03</span><b data-i18n="links.resume.t"></b><em data-i18n="links.resume.d"></em><i>↗</i></a>
+  </nav>
+
+  <div class="one-foot mono" id="contact-line">
+    <a class="mail" href="mailto:ask@alexandr.pw">ask@alexandr.pw</a>
+    <div class="links">
+      <a href="tel:+79811654023">+7 981 165-40-23</a>
+      <a href="https://t.me/AlexandrPW" rel="noopener">Telegram</a>
+      <a href="https://vk.com/alexandr_pw" rel="noopener">VK</a>
+      <a href="https://github.com/UralDeveloper" rel="noopener">GitHub</a>
     </div>
-    <div class="stats">
-      <div class="stat glass rv"><b id="sYears">0</b><span data-i18n="stats.years"></span></div>
-      <div class="stat glass rv"><b id="sWorks">0</b><span data-i18n="stats.works"></span></div>
-      <div class="stat glass rv"><b id="sPosts">0</b><span data-i18n="stats.posts"></span></div>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true"><div id="marq"></div></div>
-
-  <section class="nlinks">
-    <a class="nl rv" href="portfolio.html"><span class="n">01</span><b data-i18n="links.work.t"></b><em data-i18n="links.work.d"></em><i>↗</i></a>
-    <a class="nl rv" href="blog.html"><span class="n">02</span><b data-i18n="links.blog.t"></b><em data-i18n="links.blog.d"></em><i>↗</i></a>
-    <a class="nl rv" href="resume.html"><span class="n">03</span><b data-i18n="links.resume.t"></b><em data-i18n="links.resume.d"></em><i>↗</i></a>
-  </section>
-
-  <section id="contact">
-    <div class="cta rv">
-      <small class="mono" style="opacity:.6">// contact</small>
-      <h2 data-i18n="nav.contact"></h2>
-      <p class="lead" data-i18n="contact.text"></p>
-      <a class="big" href="mailto:ask@alexandr.pw">ask@alexandr.pw</a>
-      <div class="links">
-        <a href="tel:+79811654023">+7 981 165-40-23</a>
-        <a href="https://t.me/AlexandrPW" rel="noopener">Telegram</a>
-        <a href="https://vk.com/alexandr_pw" rel="noopener">VK</a>
-        <a href="https://www.instagram.com/alex_apw/" rel="noopener">Instagram</a>
-        <a href="https://github.com/UralDeveloper" rel="noopener">GitHub</a>
-      </div>
-    </div>
-  </section>
+  </div>
 </main>
-<footer class="foot"><span>© <span id="year"></span> alexandr.pw</span><span>WordPress · since 2015</span></footer>
+
 <script src="js/app.js"></script>
 </body>
 </html>
