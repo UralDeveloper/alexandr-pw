@@ -29,18 +29,59 @@ EN = {
  'mikroskopy-zeiss': 'ZEISS microscopes', 'uchetoff': 'Uchetoff', 'dividis-led': 'Dividis LED',
  'jurbjuro-812': 'LawBureau 812', 'atmosfera': 'Atmosphera'}
 
+DESC_EN = {
+ 'cafe-in-cafe-glavobed-servis': 'DolingerWeb came to me with an urgent project: the previous developer had failed and disappeared, and the deadline was burning. After reviewing the existing work I decided it was better to start from scratch. In under a day the site was fully built and set up on WordPress. Both companies were happy.',
+ 'termopechat': 'Front-end build for Direct-Romanoff.',
+ 'sonium': 'An online store for Sonium selling mattresses and other kinds of goods.',
+ 'angary-rossii': 'A website for a hangar manufacturer. The client was happy with the result, as were the others.',
+ 'redlex': 'An online catalogue of medical equipment for RedLex.',
+ 'klinika-lazernoj-hirurgii': 'A website for a laser surgery clinic with a catalogue of services.',
+ 'uslugi-spectehniki': 'A special-equipment rental website in Chelyabinsk for Dividis.',
+ 'bitter-proizvodstvo-metallokonstrukcii': 'A landing page for Bitter, a metal structures manufacturer.',
+ 'bitter-uslugi-plazmennoj-rezki': 'A landing page for Bitter\'s plasma cutting services.',
+ 'antidivan': 'A one-page store for outdoor goods, «Antidivan».',
+ 'dezhurnyj-santehnik': 'A website for «On-call plumber», a company providing plumbing services.',
+ 'spb-tranzit': 'A website recruiting drivers for Yandex, Bolt and Gett taxis.',
+ 'dvoreckij': 'A website for butler services in Saint Petersburg.',
+ 'dvs-gazel': 'A landing page to boost sales for a company installing Japanese engines in domestic vehicles.',
+ 'reklamnoe-agentstvo-adept': 'A refreshed website for the Adept advertising agency, built from a ready design.',
+ 'mikroskopy-zeiss': 'A subsidiary of ZEISS needed an unusual landing page to sell its products.',
+ 'uchetoff': 'Front-end and integration of a new design for Uchetoff, a company serving small and medium businesses.',
+ 'dividis-led': 'A simple landing page selling LED luminaires for Dividis.',
+ 'jurbjuro-812': 'A site built from a ready design for LawBureau 812, a legal services company in Saint Petersburg.',
+ 'atmosfera': 'The task was to build a new, modern and unusual product catalogue. The design was provided and the project was delivered in two weeks.'}
+
+def pick(im):
+    sz = im.get('sizes', {})
+    return sz.get('large') or im['url']
+
 works = []
 for p in json.loads(get(f'{API}/projects?per_page=100&_embed=wp:featuredmedia')):
     a = p.get('acf') or {}
     fm = (p.get('_embedded', {}).get('wp:featuredmedia') or [{}])[0]
     sizes = fm.get('media_details', {}).get('sizes', {})
     src = (sizes.get('medium_large') or sizes.get('large') or {}).get('source_url') or fm.get('source_url')
+    g = a.get('pj_gallery_full')
+    imgs = g if isinstance(g, list) and g else (a.get('pj_gallery') or [])
+    gallery = []
+    for im in imgs:
+        u = pick(im); l = fetch_img(u, 'projects/' + p['slug'])
+        if l:
+            gallery.append({'src': l, 'w': im['sizes'].get('large-width', im['width']) if u != im['url'] else im['width'],
+                            'h': im['sizes'].get('large-height', im['height']) if u != im['url'] else im['height']})
+    desc = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', p['content']['rendered']))).strip()
     tech = ', '.join(s['device'] for s in (a.get('pj_services') or []))
     works.append({'slug': p['slug'], 'year': p['date'][:4], 'ru': html.unescape(p['title']['rendered']),
         'en': EN.get(p['slug'], html.unescape(p['title']['rendered'])), 'url': a.get('pj_link') or '',
-        'client': a.get('pj_site_title') or '', 'tech': tech, 'img': fetch_img(src, 'works')})
+        'client': a.get('pj_site_title') or '', 'be': a.get('pj_be') or '', 'desc': {'ru': desc, 'en': DESC_EN.get(p['slug'], desc)}, 'gallery': gallery, 'tech': tech, 'img': fetch_img(src, 'works')})
 (R / 'data').mkdir(exist_ok=True)
 (R / 'data' / 'works.json').write_text(json.dumps(works, ensure_ascii=False, indent=1))
+(R / 'projects').mkdir(exist_ok=True)
+ptpl = (R / 'tools' / 'project.tpl.html').read_text()
+for w in works:
+    imgs = ''.join(f'<img class="shot rv{" tall" if g["h"]>g["w"]*1.6 else ""}" src="../{g["src"]}" width="{g["w"]}" height="{g["h"]}" alt="{html.escape(w["ru"])}" loading="lazy">' for g in w['gallery'])
+    (R / 'projects' / f"{w['slug']}.html").write_text(
+        ptpl.replace('{{slug}}', w['slug']).replace('{{title}}', html.escape(w['ru'])).replace('{{desc}}', html.escape(w['desc']['ru'])).replace('{{gallery}}', imgs))
 
 posts = []
 (R / 'articles').mkdir(exist_ok=True)

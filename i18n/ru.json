@@ -46,6 +46,10 @@
     "resume": {
       "title": "Резюме — Alexandr",
       "description": "Веб-разработчик, WordPress с 2015 года."
+    },
+    "project": {
+      "title": "",
+      "description": ""
     }
   },
   "about": {
@@ -142,5 +146,12 @@
       }
     ],
     "projects": "проектов"
+  },
+  "project": {
+    "back": "← Все проекты",
+    "visit": "Открыть сайт",
+    "be": "Смотреть на Behance",
+    "prev": "Предыдущий",
+    "next": "Следующий"
   }
 }

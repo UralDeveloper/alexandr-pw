@@ -46,6 +46,10 @@
     "resume": {
       "title": "Résumé — Alexandr",
       "description": "Web developer, WordPress since 2015."
+    },
+    "project": {
+      "title": "",
+      "description": ""
     }
   },
   "about": {
@@ -142,5 +146,12 @@
       }
     ],
     "projects": "projects"
+  },
+  "project": {
+    "back": "← All projects",
+    "visit": "Visit website",
+    "be": "View on Behance",
+    "prev": "Previous",
+    "next": "Next"
   }
 }

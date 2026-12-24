@@ -6,6 +6,18 @@
   "en": "Cafe in Cafe / GlavObed Service",
   "url": "http://cafeincafe.ru/",
   "client": "Cafe in Cafe / ГлавОбед Сервис",
+  "be": "",
+  "desc": {
+   "ru": "Ко мне обратилась компания DolingerWeb с интересным проектом. По неизвестным причинам разработчик у них не справился с проектом и куда-то пропал, проект уже горел по срокам и попросили меня как можно быстрее доработать проект который был начат другим разработчиком. Разобрав то, что делал тот человек, я понял, что увы, но лучше будет сделать проект с нуля. В итоге, чуть меньше чем за сутки проект был полностью сверстан и посажен на WordPress. Обе компании остались довольны!",
+   "en": "DolingerWeb came to me with an urgent project: the previous developer had failed and disappeared, and the deadline was burning. After reviewing the existing work I decided it was better to start from scratch. In under a day the site was fully built and set up on WordPress. Both companies were happy."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/cafe-in-cafe-glavobed-servis/FireShot-Capture-114-My-Blog-My-WordPress-Blog-cafeincafe.ru_-171x1024.png",
+    "w": 171,
+    "h": 1024
+   }
+  ],
   "tech": "Figma, WordPress, PHP, HTML, CSS, JS",
   "img": "img/works/cafeincafe-768x768.png"
  },
@@ -16,6 +28,48 @@
   "en": "Thermal printing",
   "url": "",
   "client": "",
+  "be": "",
+  "desc": {
+   "ru": "Компания Direct-Romanoff заказала верстку проекта",
+   "en": "Front-end build for Direct-Romanoff."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/termopechat/term_pech_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/termopechat/term_pech_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/termopechat/term_pech_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/termopechat/term_pech_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/termopechat/term_pech_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/termopechat/term_pech_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/termopechat/term_pech_7-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, HTML / CSS / JS",
   "img": "img/works/term_pech_prev.jpg"
  },
@@ -26,6 +80,48 @@
   "en": "Sonium",
   "url": "http://ortoform.ru/",
   "client": "Сониум",
+  "be": "",
+  "desc": {
+   "ru": "Для компании Сониум был разработан интернет-магазин по продаже матрасов и других типов товаров.",
+   "en": "An online store for Sonium selling mattresses and other kinds of goods."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/sonium/martas_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/sonium/martas_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/sonium/martas_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/sonium/martas_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/sonium/martas_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/sonium/martas_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/sonium/martas_7-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress / WooCommerce, PHP, HTML / CSS / JS",
   "img": "img/works/martas_prev.jpg"
  },
@@ -36,6 +132,43 @@
   "en": "Hangars of Russia",
   "url": "http://rosangar.ru/",
   "client": "Ангары России",
+  "be": "",
+  "desc": {
+   "ru": "Обратились ко мне как-то ребята из некой компании и заказали сайт по ангарам. Они как и другие клиенты остались довольны работой.",
+   "en": "A website for a hangar manufacturer. The client was happy with the result, as were the others."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/angary-rossii/ra_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/angary-rossii/ra_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/angary-rossii/ra_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/angary-rossii/ra_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/angary-rossii/ra_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/angary-rossii/ra_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/ra_prev-1.jpg"
  },
@@ -46,6 +179,43 @@
   "en": "RedLex",
   "url": "http://redlex.ru/",
   "client": "RedLex",
+  "be": "",
+  "desc": {
+   "ru": "Ко мне обратилась компания RedLex для разработки интернет каталога медицинского оборудования",
+   "en": "An online catalogue of medical equipment for RedLex."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/redlex/redlex_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/redlex/redlex_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/redlex/redlex_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/redlex/redlex_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/redlex/redlex_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/redlex/redlex_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/redlex.jpg"
  },
@@ -56,6 +226,78 @@
   "en": "Laser Surgery Clinic",
   "url": "https://lasermedi.ru/",
   "client": "Клиника лазерной хирургии",
+  "be": "",
+  "desc": {
+   "ru": "Сайт для клиники лазерной хирургии с каталогом услуг.",
+   "en": "A website for a laser surgery clinic with a catalogue of services."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_7-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_8-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_9-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_10-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_11-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_12-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/klinika-lazernoj-hirurgii/laser_medi_13-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/laser_medi.jpg"
  },
@@ -66,6 +308,38 @@
   "en": "Special equipment services",
   "url": "https://xn---74-iddlasdate3axxesic0cr.xn--p1ai/",
   "client": "Услуги спецтехники",
+  "be": "",
+  "desc": {
+   "ru": "Разработка сайта по аренде спецтехники в Челябинске для компании Дивидис",
+   "en": "A special-equipment rental website in Chelyabinsk for Dividis."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/uslugi-spectehniki/spec_tech_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/uslugi-spectehniki/spec_tech_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/uslugi-spectehniki/spec_tech_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/uslugi-spectehniki/spec_tech_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/uslugi-spectehniki/spec_tech_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/spec_tech.jpg"
  },
@@ -76,6 +350,38 @@
   "en": "Bitter — metal structures",
   "url": "http://plazma174.ru/metallokonstruktsii/",
   "client": "Bitter - Изготовление металлоконструкций",
+  "be": "",
+  "desc": {
+   "ru": "Разработка Landing Page для компании Bitter по производству металлоконструкций",
+   "en": "A landing page for Bitter, a metal structures manufacturer."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/bitter-proizvodstvo-metallokonstrukcii/bitter_metall_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/Bitter-metall.jpg"
  },
@@ -86,6 +392,33 @@
   "en": "Bitter — plasma cutting",
   "url": "http://plazma174.ru/",
   "client": "Bitter - Плазменная резка",
+  "be": "",
+  "desc": {
+   "ru": "Разработка Landing Page для компании Bitter по услугам плазменной резки",
+   "en": "A landing page for Bitter's plasma cutting services."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/bitter-uslugi-plazmennoj-rezki/plazm_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/bitter_plazm.jpg"
  },
@@ -96,6 +429,48 @@
   "en": "Antidivan",
   "url": "http://xn--80aafhtb6af3b.xn--p1ai/",
   "client": "Антидиван",
+  "be": "",
+  "desc": {
+   "ru": "Разработка «лендосайта» по продаже товаров для активного отдыха «Антидиван»",
+   "en": "A one-page store for outdoor goods, «Antidivan»."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/antidivan/antidivan_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/antidivan/antidivan_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/antidivan/antidivan_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/antidivan/antidivan_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/antidivan/antidivan_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/antidivan/antidivan_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/antidivan/antidivan_7-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/antidivan.jpg"
  },
@@ -106,6 +481,43 @@
   "en": "On-call plumber",
   "url": "",
   "client": "",
+  "be": "",
+  "desc": {
+   "ru": "Разработка сайта для компании «Дежурный сантехник». Компания занимается предоставлением сантехнических услуг.",
+   "en": "A website for «On-call plumber», a company providing plumbing services."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/dezhurnyj-santehnik/plumber_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/plumber_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/plumber_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/plumber_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/plumber_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dezhurnyj-santehnik/plumber_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/plumber.jpg"
  },
@@ -116,6 +528,28 @@
   "en": "SPB Transit",
   "url": "http://pt178.ru/",
   "client": "СПБ Транзит",
+  "be": "",
+  "desc": {
+   "ru": "Разработка сайта по приему водителей на работу в такси Яндекс, Bolt и Gett",
+   "en": "A website recruiting drivers for Yandex, Bolt and Gett taxis."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/spb-tranzit/taxi_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/spb-tranzit/taxi_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/spb-tranzit/taxi_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/taxi.jpg"
  },
@@ -126,6 +560,28 @@
   "en": "Butler",
   "url": "",
   "client": "",
+  "be": "",
+  "desc": {
+   "ru": "Разработка сайта для услуг дворецкого в Санкт-Петербурге",
+   "en": "A website for butler services in Saint Petersburg."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/dvoreckij/dvorec_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvoreckij/dvorec_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvoreckij/dvorec_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/dvorec.jpg"
  },
@@ -136,6 +592,53 @@
   "en": "Gazelle engines",
   "url": "http://xn-----6kcbbhhecnfxed8bi1a9f5j.xn--p1ai/",
   "client": "ДВС Газель",
+  "be": "",
+  "desc": {
+   "ru": "Для компании по установки японских двигателей на отечественные автомобили для повышения продаж требовался Landing Page",
+   "en": "A landing page to boost sales for a company installing Japanese engines in domestic vehicles."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/dvs-gazel/dvs_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/dvs_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/dvs_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/dvs_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/dvs_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/dvs_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/dvs_7-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dvs-gazel/dvs_8-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/dvs-1.jpg"
  },
@@ -146,6 +649,28 @@
   "en": "Adept advertising agency",
   "url": "http://adept174.ru/",
   "client": "РА Адепт",
+  "be": "",
+  "desc": {
+   "ru": "Разработка обновленного сайта по готовому дизайну для РА Адепт",
+   "en": "A refreshed website for the Adept advertising agency, built from a ready design."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/reklamnoe-agentstvo-adept/adept_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/reklamnoe-agentstvo-adept/adept_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/reklamnoe-agentstvo-adept/adept_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/adept.jpg"
  },
@@ -156,6 +681,98 @@
   "en": "ZEISS microscopes",
   "url": "",
   "client": "",
+  "be": "",
+  "desc": {
+   "ru": "Дочерняя компания ZEISS поставила задачу сделать необычный Landing Page для продажи продукции.",
+   "en": "A subsidiary of ZEISS needed an unusual landing page to sell its products."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_01.png",
+    "w": 925,
+    "h": 483
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_02.png",
+    "w": 925,
+    "h": 480
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_03.png",
+    "w": 925,
+    "h": 483
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_04.png",
+    "w": 925,
+    "h": 482
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_05.png",
+    "w": 925,
+    "h": 481
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_06.png",
+    "w": 925,
+    "h": 481
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_07.png",
+    "w": 925,
+    "h": 482
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_08.png",
+    "w": 925,
+    "h": 481
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_09.png",
+    "w": 925,
+    "h": 482
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_10.png",
+    "w": 925,
+    "h": 481
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_11.png",
+    "w": 925,
+    "h": 483
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_12.png",
+    "w": 925,
+    "h": 481
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_13.png",
+    "w": 925,
+    "h": 482
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_14.png",
+    "w": 925,
+    "h": 483
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_15.png",
+    "w": 925,
+    "h": 481
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_16.png",
+    "w": 925,
+    "h": 481
+   },
+   {
+    "src": "img/projects/mikroskopy-zeiss/zeiss-home_17.png",
+    "w": 925,
+    "h": 483
+   }
+  ],
   "tech": "Photoshop, WordPress, HTML / CSS / JS",
   "img": "img/works/zeiss.jpg"
  },
@@ -166,6 +783,28 @@
   "en": "Uchetoff",
   "url": "https://учетофф.рф",
   "client": "Учетофф",
+  "be": "",
+  "desc": {
+   "ru": "Верстка и интеграция нового дизайна для компании по услугам для малого и среднего бизнеса Учетофф",
+   "en": "Front-end and integration of a new design for Uchetoff, a company serving small and medium businesses."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/uchetoff/uchetoff_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/uchetoff/uchetoff_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/uchetoff/uchetoff_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/uchetoff.jpg"
  },
@@ -176,6 +815,28 @@
   "en": "Dividis LED",
   "url": "",
   "client": "Дивидис",
+  "be": "",
+  "desc": {
+   "ru": "Простой Landing Page по продаже LED-светильников компании Дивидис",
+   "en": "A simple landing page selling LED luminaires for Dividis."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/dividis-led/led_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dividis-led/led_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/dividis-led/led_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/led-1.jpg"
  },
@@ -186,6 +847,28 @@
   "en": "LawBureau 812",
   "url": "http://urburo812.ru/",
   "client": "ЮрБюро 812",
+  "be": "",
+  "desc": {
+   "ru": "Разработка проекта по готовому дизайну для компании юридических услуг ЮрБюро 812 в Санкт-Петербурге",
+   "en": "A site built from a ready design for LawBureau 812, a legal services company in Saint Petersburg."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/jurbjuro-812/urburo812_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/jurbjuro-812/urburo812_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/jurbjuro-812/urburo812_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Figma, WordPress, PHP, HTML / CSS / JS",
   "img": "img/works/urburo812-1.jpg"
  },
@@ -196,6 +879,68 @@
   "en": "Atmosphera",
   "url": "http://atmopro.ru",
   "client": "НПО Атмосфера",
+  "be": "https://www.behance.net/gallery/104703601/Atmosphere-atmosfera",
+  "desc": {
+   "ru": "Была поставлена разработать новый, современный и необычный каталог продукции компании. Предоставили дизайн и через 2 недели проект был сдан заказчику.",
+   "en": "The task was to build a new, modern and unusual product catalogue. The design was provided and the project was delivered in two weeks."
+  },
+  "gallery": [
+   {
+    "src": "img/projects/atmosfera/screen_1-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_2-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_3-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_4-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_5-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_6-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_7-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_8-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_9-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_10-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   },
+   {
+    "src": "img/projects/atmosfera/screen_11-1024x1024.jpg",
+    "w": 640,
+    "h": 640
+   }
+  ],
   "tech": "Photoshop, WordPress, PHP, HTML / CSS / JS, Bootstrap",
   "img": "img/works/atmopro_2017-1.jpg"
  }

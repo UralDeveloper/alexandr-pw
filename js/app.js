@@ -53,17 +53,27 @@ function splitWords(el){
 
 async function load(l){
   const page=document.body.dataset.page;
-  const [d,works,posts]=await Promise.all([J(`i18n/${l}.json`),$('#works,#sWorks,#svc')?J('data/works.json'):0,$('#posts,#sPosts')?J('data/posts.json'):0]);
+  const [d,works,posts]=await Promise.all([J(`i18n/${l}.json`),$('#works,#sWorks,#svc,#pn')?J('data/works.json'):0,$('#posts,#sPosts')?J('data/posts.json'):0]);
   document.documentElement.lang=l;
   localStorage.setItem('lang',l);
+  if(page==='project'&&works){
+    const w=works.find(x=>x.slug===document.body.dataset.slug);
+    if(w){
+      d.project.tag=`${w.year} · ${w.tech}`;d.project.h1=w[l];d.project.lead=w.desc[l];
+      d.pages.project={title:`${w[l]} — alexandr.pw`,description:w.desc[l]};
+      $('#pbtns').innerHTML=(w.url?`<a class="btn" href="${esc(w.url)}" target="_blank" rel="noopener">${d.project.visit}</a>`:'')+(w.be?`<a class="btn ghost" href="${esc(w.be)}" target="_blank" rel="noopener">${d.project.be}</a>`:'');
+      const i=works.indexOf(w),pv=works[(i+works.length-1)%works.length],nx=works[(i+1)%works.length];
+      $('#pn').innerHTML=`<a href="${pv.slug}.html"><small>‹ ${d.project.prev}</small><b>${esc(pv[l])}</b></a><a href="../portfolio.html" class="all">${d.project.back}</a><a href="${nx.slug}.html" class="nx"><small>${d.project.next} ›</small><b>${esc(nx[l])}</b></a>`;
+    }
+  }
   const pm=d.pages&&d.pages[page];
   if(pm){document.title=pm.title;document.querySelector('meta[name=description]').content=pm.description}
   $$('[data-i18n]').forEach(e=>e.innerHTML=typo(get(d,e.dataset.i18n)||''));
   if(!reduce)$$('h1[data-i18n]').forEach(splitWords);
   if(works&&$('#works')){
     $('#works').innerHTML=works.map((w,i)=>{
-      const t=esc(w[l]),a=w.url?`href="${esc(w.url)}" target="_blank" rel="noopener"`:'';
-      return `<a class="card rv" ${a}><div class="pic"><span class="num">${String(i+1).padStart(2,'0')}</span>${w.url?'<span class="arrow">↗</span>':''}${w.img?`<img src="${w.img}" alt="${t}" loading="lazy">`:''}</div><h3>${t}</h3><p>${esc(w.tech)} · ${w.year}</p></a>`}).join('');
+      const t=esc(w[l]),a=`href="projects/${w.slug}.html"`;
+      return `<a class="card rv" ${a}><div class="pic"><span class="num">${String(i+1).padStart(2,'0')}</span><span class="arrow">›</span>${w.img?`<img src="${w.img}" alt="${t}" loading="lazy">`:''}</div><h3>${t}</h3><p>${esc(w.tech)} · ${w.year}</p></a>`}).join('');
     const seen=new Set();
     const cl=works.filter(w=>w.client&&!seen.has(w.client.split(' - ')[0])&&seen.add(w.client.split(' - ')[0]))
       .map(w=>{const n=esc(l==='ru'?w.client.split(' - ')[0]:w.en.split(' — ')[0]);return `<a ${w.url?`href="${esc(w.url)}" target="_blank" rel="noopener"`:''}><span>${n}</span></a>`});
