@@ -106,6 +106,7 @@ function count(sel,to){const e=$(sel);if(!e)return;const t0=performance.now();(f
 
 let io;
 function reveal(){
+  setTimeout(()=>$$('.rv:not(.in)').forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')}),3000);
   io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
   $$('.rv:not(.in)').forEach(e=>{
     const sib=[...e.parentNode.children].indexOf(e);

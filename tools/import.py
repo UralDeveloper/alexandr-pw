@@ -79,7 +79,7 @@ for p in json.loads(get(f'{API}/projects?per_page=100&_embed=wp:featuredmedia'))
 (R / 'projects').mkdir(exist_ok=True)
 ptpl = (R / 'tools' / 'project.tpl.html').read_text()
 for w in works:
-    imgs = ''.join(f'<img class="shot rv{" tall" if g["h"]>g["w"]*1.6 else ""}" src="../{g["src"]}" width="{g["w"]}" height="{g["h"]}" alt="{html.escape(w["ru"])}" loading="lazy">' for g in w['gallery'])
+    imgs = ''.join(f'<img class="shot{" tall" if g["h"]>g["w"]*1.6 else ""}" src="../{g["src"]}" width="{g["w"]}" height="{g["h"]}" alt="{html.escape(w["ru"])}" loading="lazy">' for g in w['gallery'])
     (R / 'projects' / f"{w['slug']}.html").write_text(
         ptpl.replace('{{slug}}', w['slug']).replace('{{title}}', html.escape(w['ru'])).replace('{{desc}}', html.escape(w['desc']['ru'])).replace('{{gallery}}', imgs))
 
