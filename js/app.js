@@ -6,7 +6,26 @@ const base=document.body.dataset.base||'';
 const urlLang=new URLSearchParams(location.search).get('lang');
 let lang=[urlLang,localStorage.getItem('lang'),(navigator.language||'ru').slice(0,2)].find(l=>LANGS.includes(l))||'ru';
 const J=u=>fetch(base+u).then(r=>r.json());
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const NB='\u00A0';
+/* неразрывные пробелы: предлоги, союзы, частицы, числа с единицами, тире */
+function typo(str){
+  return String(str).split(/(<[^>]+>)/).map(part=>{
+    if(part[0]==='<')return part;
+    let t=part;
+    t=t.replace(/[ \t]+([—–])(?=[ \u00A0])/g,NB+'$1');
+    for(let i=0;i<2;i++)t=t.replace(/(^|[\s\u00A0(«"„])([A-Za-zА-Яа-яЁё]{1,3}) (?=[^\s])/g,'$1$2'+NB);
+    t=t.replace(/(\d) (?=[A-Za-zА-Яа-яЁё%₽$€°])/g,'$1'+NB);
+    t=t.replace(/(№|§|©) /g,'$1'+NB);
+    t=t.replace(/([А-Яа-яЁё]{1,2}\.) (?=[А-ЯЁ]\.)/g,'$1'+NB);
+    return t;
+  }).join('');
+}
+function typoDom(root){
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('pre,code,script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(n=>n.textContent=typo(n.textContent));
+}
+const esc=s=>typo(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let firstRun=true;
 
@@ -16,9 +35,9 @@ function splitWords(el){
     [...n.childNodes].forEach(c=>{
       if(c.nodeType===3){
         const f=document.createDocumentFragment();
-        c.textContent.split(/(\s+)/).forEach(t=>{
+        c.textContent.split(/([ \t\n]+)/).forEach(t=>{
           if(!t)return;
-          if(/^\s+$/.test(t)){f.append(' ');return}
+          if(/^[ \t\n]+$/.test(t)){f.append(' ');return}
           const w=document.createElement('span');w.className='w';
           const s=document.createElement('span');s.textContent=t;s.style.setProperty('--i',i++);
           w.append(s);f.append(w);
@@ -36,7 +55,7 @@ async function load(l){
   localStorage.setItem('lang',l);
   const pm=d.pages&&d.pages[page];
   if(pm){document.title=pm.title;document.querySelector('meta[name=description]').content=pm.description}
-  $$('[data-i18n]').forEach(e=>e.innerHTML=get(d,e.dataset.i18n)||'');
+  $$('[data-i18n]').forEach(e=>e.innerHTML=typo(get(d,e.dataset.i18n)||''));
   if(!reduce)$$('h1[data-i18n]').forEach(splitWords);
   if(works&&$('#works')){
     $('#works').innerHTML=works.map((w,i)=>{
@@ -124,3 +143,5 @@ function resume(d,works,l){
   $('#tl').innerHTML=Object.keys(by).sort().reverse().map(y=>`<div><b>${y}</b><p><strong>${by[y].length} ${r.projects}:</strong> ${by[y].map(esc).join(', ')}</p></div>`).join('');
   const pb=$('#print');if(pb)pb.onclick=()=>print();
 }
+
+document.querySelectorAll('.post .body,.post h1').forEach(e=>{if(!e.dataset.ty){e.dataset.ty=1;typoDom(e)}});
