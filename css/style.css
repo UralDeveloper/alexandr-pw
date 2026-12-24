@@ -169,3 +169,7 @@ section{padding:56px 0 0}
 @media(max-height:520px){body.home{height:auto;overflow:auto}.one{height:auto;min-height:100vh}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.w>span{transform:none;opacity:1}}
 @media print{.head,#prog,.cta,.foot,.btn,.phead .lead,.tag{display:none!important}.rv{opacity:1!important;transform:none!important}.phead{padding:0}.rs aside{position:static}}
+
+/* градиент в заголовке: красим каждое слово, иначе текст пропадает */
+h1 em:has(.w){background:none;-webkit-background-clip:border-box;background-clip:border-box;color:inherit}
+h1 em .w>span{background:linear-gradient(90deg,#0071e3,#8e44ff 60%,#ff6a3d);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
