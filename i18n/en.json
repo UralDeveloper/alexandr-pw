@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Alexandr — WordPress web development",
-    "description": "Turnkey WordPress websites, advertising and SEO."
+    "description": "Turnkey WordPress websites and SEO."
   },
   "nav": {
     "work": "Work",
@@ -13,7 +13,7 @@
   "hero": {
     "eyebrow": "Alexandr · Web developer",
     "title": "Web development, <em>without the extra</em>.",
-    "lead": "I have been building websites since 2015 — dozens of projects for private clients and large companies. Design, front-end, development, SEO and advertising, turnkey.",
+    "lead": "I have been building websites since 2015 — dozens of projects for private clients and large companies. Design, front-end, development and SEO, turnkey.",
     "cta": "Discuss a project"
   },
   "contact": {
@@ -33,7 +33,7 @@
   "pages": {
     "home": {
       "title": "Alexandr — WordPress web development",
-      "description": "Turnkey WordPress websites, advertising and SEO."
+      "description": "Turnkey WordPress websites and SEO."
     },
     "portfolio": {
       "title": "Portfolio — Alexandr",
@@ -54,7 +54,7 @@
   },
   "about": {
     "h2": "About me in short",
-    "p1": "I am Alexandr. Since 2015 I build WordPress websites — from design and front-end to launch, SEO and advertising.",
+    "p1": "I am Alexandr. Since 2015 I build WordPress websites — from design and front-end to launch and SEO.",
     "p2": "I work with private clients and large companies. I take a project end-to-end or just a part: mockups, development, improvements, promotion. Fair price and clear deadlines."
   },
   "links": {
@@ -91,7 +91,7 @@
     "s2": "// services",
     "s3": "// stack",
     "s4": "// projects by year",
-    "summary": "I develop and promote WordPress websites since 2015. I cover the full cycle: design, front-end, development, integrations, SEO and advertising setup. I have worked with private clients and companies from various industries.",
+    "summary": "I develop and promote WordPress websites since 2015. I cover the full cycle: design, front-end, development, integrations and SEO. I have worked with private clients and companies from various industries.",
     "services": [
       {
         "t": "Turnkey websites",
@@ -102,8 +102,8 @@
         "d": "Figma and Photoshop mockups, responsive layout, custom themes."
       },
       {
-        "t": "SEO & ads",
-        "d": "Technical optimisation, structure, ad campaign setup."
+        "t": "SEO",
+        "d": "Technical optimisation, structure, website promotion."
       },
       {
         "t": "Improvements & support",
@@ -140,8 +140,7 @@
       {
         "t": "Marketing",
         "i": [
-          "SEO",
-          "Yandex Direct"
+          "SEO"
         ]
       }
     ],
