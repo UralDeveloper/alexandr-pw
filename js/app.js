@@ -59,17 +59,8 @@ async function load(l){
   if(page==='project'&&works){
     const w=works.find(x=>x.slug===document.body.dataset.slug);
     if(w){
-      d.project.h1=w[l];d.project.lead=w.desc[l];
       d.pages.project={title:`${w[l]} — alexandr.pw`,description:w.desc[l]};
-      const P=d.project,host=w.url?w.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/.*$/,''):'';
-      $('#pbtns').innerHTML=(w.url?`<a class="btn" href="${esc(w.url)}" target="_blank" rel="noopener">${P.visit}</a>`:'')+(w.be?`<a class="btn ghost" href="${esc(w.be)}" target="_blank" rel="noopener">${P.be}</a>`:'');
-      const client=(w.client||'').split(' - ')[0];
-      $('#facts').innerHTML=[[P.year,w.year],[P.client,client&&client!==w.ru?client:''],[P.tech,w.tech.split(', ').map(t=>`<span>${esc(t)}</span>`).join('')],[P.site,host?`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(host)}</a>`:'']]
-        .filter(x=>x[1]).map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('');
-      const mb=$('#more');if(mb){mb.textContent=P.more.replace('{n}',mb.dataset.n);mb.onclick=()=>{$$('.it.more').forEach(e=>e.classList.remove('more'));mb.parentNode.remove()}}
-      const i=works.indexOf(w),pv=works[(i+works.length-1)%works.length],nx=works[(i+1)%works.length];
-      const pc=(x,lab,cls)=>`<a class="pcard ${cls}" href="${x.slug}.html">${x.img?`<img src="../${x.img}" alt="">`:''}<span><small>${lab}</small><b>${esc(x[l])}</b></span></a>`;
-      $('#pn').innerHTML=pc(pv,'‹ '+P.prev,'')+pc(nx,P.next+' ›','nx');
+      if(window.renderProject)renderProject(w,works,d,l);
     }
   }
   const pm=d.pages&&d.pages[page];
