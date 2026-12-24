@@ -240,3 +240,8 @@ body.home{height:100vh;height:100dvh;overflow:hidden}
   .one-foot{justify-content:center}.one-foot .links{display:none}
 }
 @media(max-height:520px){body.home{height:auto;overflow:auto}.one{height:auto;min-height:100vh}}
+
+.one .shot.s2{position:relative;right:auto;top:auto;width:min(420px,88%);max-height:78%;aspect-ratio:4/3;margin:auto;animation:bob 8s ease-in-out infinite}
+.stage{display:grid;place-items:center}
+.one .nl .n{display:none}
+.one .nl{grid-template-areas:"b i" "e e";grid-template-columns:1fr auto}

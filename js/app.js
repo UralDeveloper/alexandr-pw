@@ -54,8 +54,8 @@ async function load(l){
     if($('#tW'))$('#tW').textContent=works.length;
     if(firstRun){
       const withImg=works.filter(w=>w.img);
-      [['#sh1',withImg[0]],['#sh2',withImg[3]]].forEach(([s,w])=>{if(w&&$(s))$(s).innerHTML=`<img src="${w.img}" alt="">`});
-      count('#sWorks',works.length);count('#sYears',new Date().getFullYear()-2015);count('#sPosts',posts?posts.length:9);
+      [['#sh2',withImg[3]]].forEach(([s,w])=>{if(w&&$(s))$(s).innerHTML=`<img src="${w.img}" alt="">`});
+      
     }
   }
   if(works&&$('#svc'))resume(d,works,l);
